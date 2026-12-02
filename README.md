@@ -1,4 +1,4 @@
-# drogeria
+# Aurora drogéria
 
 ## Projektfelelős: Kriván Zoé Hajnal
 
@@ -9,4 +9,8 @@
 - **CSS3** – egyedi stílusok (`css/style.css`)
 - **Bootstrap** – reszponzív elrendezés és navigációs elemek
 - **JavaScript** – dinamikus tartalombeillesztés (`js/app.js`, `fetch` segítségével betöltött `header.html`)
+
+## A weboldal funkciói
+- Felhasználóbarát felépítés
+- 
 
