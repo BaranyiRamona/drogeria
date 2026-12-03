@@ -1,16 +1,56 @@
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="./index.html">Főoldal</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+<nav class="navbar navbar-expand-lg custom-navbar py-3">
+  <div class="container">
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+      aria-controls="mainNavbar" aria-expanded="false" aria-label="Menü megnyitása">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-      <div class="navbar-nav">
-        <a class="nav-link active" aria-current="page" href="./haztartas.html">Háztartás</a>
-        <a class="nav-link" href="./kozmetika.html">Kozmetika</a>
-        <a class="nav-link" href="./hajapolas.html">Hajápolás</a>
-        <a class="nav-link" href="./test.html">Testápolás</a>
-        <a class="nav-link" href="./parfum.html">Parfüméria</a>
+
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-4">
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            KOZMETIKUMOK
+          </a>
+          <ul class="dropdown-menu custom-dropdown">
+            <li><a class="dropdown-item" href="#">Arcápolás</a></li>
+            <li><a class="dropdown-item" href="#">Smink</a></li>
+            <li><a class="dropdown-item" href="#">Testápolás</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            PARFÜMÖK
+          </a>
+          <ul class="dropdown-menu custom-dropdown">
+            <li><a class="dropdown-item" href="#">Női parfümök</a></li>
+            <li><a class="dropdown-item" href="#">Férfi parfümök</a></li>
+            <li><a class="dropdown-item" href="#">Uniszex illatok</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">ÚJDONSÁGOK</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">RÓLUNK</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">BLOG</a>
+        </li>
+      </ul>
+
+      <div class="d-flex align-items-center gap-3 nav-icons">
+        <a href="#" class="nav-icon-link position-relative" aria-label="Kosár">
+          <i class="bi bi-cart2"></i>
+          <span class="badge rounded-pill custom-badge">2</span>
+        </a>
+        <a href="#" class="nav-icon-link" aria-label="Fiókom">
+          <i class="bi bi-person"></i>
+        </a>
+        <a href="#" class="nav-icon-link" aria-label="Instagram">
+          <i class="bi bi-instagram"></i>
+        </a>
       </div>
     </div>
   </div>
