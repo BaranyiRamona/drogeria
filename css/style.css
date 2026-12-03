@@ -51,15 +51,6 @@
     transform: translateY(-1px);
 }
 
-.custom-badge {
-    background-color: #D3968C; 
-    color: #0A3323;
-    font-size: 0.65rem;
-    position: absolute;
-    top: -4px;
-    right: -8px;
-}
-
 .navbar-toggler:focus {
     box-shadow: none;
 }
