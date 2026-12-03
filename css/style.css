@@ -63,3 +63,53 @@
 .navbar-toggler:focus {
     box-shadow: none;
 }
+
+
+
+
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+
+.footer {
+  background-color: #0A3323;
+  color: #ffffff;            
+  padding: 40px 20px;        
+}
+
+
+.footer-tartalom {
+  max-width: 1000px;         
+  margin: 0 auto;           
+  display: flex;             
+  justify-content: space-between; 
+  flex-wrap: wrap;           
+  gap: 20px;                 
+}
+
+
+.oszlop {
+  flex: 1;                   
+  min-width: 200px;          
+}
+
+.oszlop ul {
+  list-style: none;          
+  padding: 0;
+}
+
+.oszlop ul li {
+  margin-bottom: 8px;
+}
+
+.oszlop a {
+  color: #cccccc;
+  text-decoration: none;     
+}
+
+.oszlop a:hover {
+  color: #ffffff;            
+}
