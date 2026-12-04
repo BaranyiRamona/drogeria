@@ -54,9 +54,17 @@
     box-shadow: none;
 }
 
+hr{
+  color: white;
+}
 
 
-
+.playfair-display-uniquifier{
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 24px;
+  font-style: italic;
+}
 
 body {
   margin: 0;
