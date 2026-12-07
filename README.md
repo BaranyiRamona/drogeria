@@ -1,4 +1,4 @@
-# Aurora drogéria
+# DZR drogéria
 
 ## Projektfelelős: Kriván Zoé Hajnal
 
