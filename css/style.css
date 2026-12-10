@@ -4,11 +4,12 @@
     background-position: center center;
     background-size: 100% ;
     height: 200px;
-    
+
 }
 
 .mosas{
-    background-image:url(../img/mosasbanner.png);
+
+    background-image:url(../img/DZR_mosobanner.png);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: 100% ;
@@ -28,7 +29,7 @@ h2 {
   gap: 10px;
 }
 
-.categories a {
+.kategoriak a {
   background: #f0f3f5;
   color: #263b50;
   text-decoration: none;
@@ -38,7 +39,7 @@ h2 {
   transition: 0.2s;
 }
 
-.categories a:hover {
+.kategoriak a:hover {
   background: #dceaf2;
 }
     
