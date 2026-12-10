@@ -85,14 +85,14 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Lábléc */
+
 .footer {
     background-color: #0A3323;
     color: white;
     padding: 40px 20px;
 }
 
-/* Lábléc tartalma */
+
 .footer-tartalom {
     max-width: 1000px;
     margin: auto;
@@ -102,7 +102,7 @@ body {
     gap: 20px;
 }
 
-/* Oszlopok */
+
 .oszlop {
     flex: 1;
     min-width: 200px;
@@ -126,7 +126,6 @@ body {
     color: white;
 }
 
-/* Arc */
 
 .dzr-nav {
   background-color: #0A3323; 
@@ -189,18 +188,4 @@ body {
 
 .dzr-modal .modal-header,
 .dzr-modal .modal-footer{
-  border-color: #839958;
-}
-.smink-banner{
-    background-color:#105666;
-            color:#f7f4d5 ;
-            text-align: center;
-            padding: 8px 15px;
-            font-size:30px ;
-            letter-spacing: 0.5px;
-            height: 35px;
-}
-
-.smink-banner2{
-
-}
+  border-color: #839958;}
