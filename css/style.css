@@ -1,9 +1,10 @@
-.haztartas{
+.banner-haztartas{
     background-image:url(../img/haztartasbanner.png);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: 100% ;
     height: 200px;
+    
 }
 
 .mosas{
