@@ -125,3 +125,16 @@ body {
 .oszlop a:hover {
     color: white;
 }
+.smink-banner{
+    background-color:#105666;
+            color:#f7f4d5 ;
+            text-align: center;
+            padding: 8px 15px;
+            font-size:30px ;
+            letter-spacing: 0.5px;
+            height: 35px;
+}
+
+.smink-banner2{
+    
+}
