@@ -125,3 +125,70 @@ body {
 .oszlop a:hover {
     color: white;
 }
+
+
+
+/* Arc */
+
+.dzr-nav {
+  background-color: #0A3323; /* Dark green */
+}
+
+.cim {
+  color: #105666;            /* Midnight green */
+  border-bottom: 2px solid #839958;
+  padding-bottom: 8px;
+}
+
+.arc-card {
+  background-color: #ffffff;
+  border: 1px solid #839958; /* Moss green */
+}
+
+.arc-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.arc {
+  font-weight: bold;
+  font-size: 18px;
+  color: #105666;            /* Midnight green */
+}
+
+/* Kosárba gomb */
+.arc-btn {
+  background-color: #D3968C; /* Rosy brown */
+  color: #0A3323;
+  font-weight: 500;
+  border: none;
+}
+
+.dzr-btn:hover {
+  background-color: #839958; /* Moss green */
+  color: #ffffff;
+}
+
+/* Részletek gomb */
+.dzr-btn-reszletek {
+  background-color: transparent;
+  color: #105666;            /* Midnight green */
+  border: 1px solid #105666;
+}
+
+.dzr-btn-reszletek:hover {
+  background-color: #105666;
+  color: #ffffff;
+}
+
+/* Felugró ablak */
+.dzr-modal {
+  background-color: #F7F4D5; /* Beige */
+  color: #0A3323;
+  border: 2px solid #0A3323;
+}
+
+.dzr-modal .modal-header,
+.dzr-modal .modal-footer {
+  border-color: #839958;
+}
