@@ -86,14 +86,14 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Lábléc */
+
 .footer {
     background-color: #0A3323;
     color: white;
     padding: 40px 20px;
 }
 
-/* Lábléc tartalma */
+
 .footer-tartalom {
     max-width: 1000px;
     margin: auto;
@@ -103,7 +103,7 @@ body {
     gap: 20px;
 }
 
-/* Oszlopok */
+
 .oszlop {
     flex: 1;
     min-width: 200px;
@@ -126,16 +126,67 @@ body {
 .oszlop a:hover {
     color: white;
 }
-.smink-banner{
-    background-color:#105666;
-            color:#f7f4d5 ;
-            text-align: center;
-            padding: 8px 15px;
-            font-size:30px ;
-            letter-spacing: 0.5px;
-            height: 35px;
+
+
+.dzr-nav {
+  background-color: #0A3323; 
 }
 
-.smink-banner2{
-    
+.cim {
+  color: #105666;            
+  border-bottom: 2px solid #839958;
+  padding-bottom: 8px;
 }
+
+.arc-card {
+  background-color: #ffffff;
+  border: 1px solid #839958; 
+}
+
+.arc-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.arc {
+  font-weight: bold;
+  font-size: 18px;
+  color: #105666;           
+}
+
+/* Kosárba gomb */
+.arc-btn {
+  background-color: #D3968C; 
+
+  color: #0A3323;
+  font-weight: 500;
+  border: none;
+}
+
+.dzr-btn:hover {
+  background-color: #839958; 
+  color: #ffffff;
+}
+
+/* Részletek gomb */
+.dzr-btn-reszletek {
+  background-color: transparent;
+  color: #105666;            
+  border: 1px solid #105666;
+}
+
+.dzr-btn-reszletek:hover {
+  background-color: #105666;
+  color: #ffffff;
+}
+
+/* Felugró ablak */
+.dzr-modal {
+  background-color: #F7F4D5; 
+  color: #0A3323;
+  border: 2px solid #0A3323;
+}
+
+.dzr-modal .modal-header,
+.dzr-modal .modal-footer{
+  border-color: #839958;}
