@@ -129,18 +129,18 @@ body {
 /* Arc */
 
 .dzr-nav {
-  background-color: #0A3323; /* Dark green */
+  background-color: #0A3323; 
 }
 
 .cim {
-  color: #105666;            /* Midnight green */
+  color: #105666;            
   border-bottom: 2px solid #839958;
   padding-bottom: 8px;
 }
 
 .arc-card {
   background-color: #ffffff;
-  border: 1px solid #839958; /* Moss green */
+  border: 1px solid #839958; 
 }
 
 .arc-card img {
@@ -151,26 +151,27 @@ body {
 .arc {
   font-weight: bold;
   font-size: 18px;
-  color: #105666;            /* Midnight green */
+  color: #105666;           
 }
 
 /* Kosárba gomb */
 .arc-btn {
-  background-color: #D3968C; /* Rosy brown */
+  background-color: #D3968C; 
+
   color: #0A3323;
   font-weight: 500;
   border: none;
 }
 
 .dzr-btn:hover {
-  background-color: #839958; /* Moss green */
+  background-color: #839958; 
   color: #ffffff;
 }
 
 /* Részletek gomb */
 .dzr-btn-reszletek {
   background-color: transparent;
-  color: #105666;            /* Midnight green */
+  color: #105666;            
   border: 1px solid #105666;
 }
 
@@ -181,7 +182,7 @@ body {
 
 /* Felugró ablak */
 .dzr-modal {
-  background-color: #F7F4D5; /* Beige */
+  background-color: #F7F4D5; 
   color: #0A3323;
   border: 2px solid #0A3323;
 }
