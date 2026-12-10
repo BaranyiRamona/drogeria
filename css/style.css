@@ -125,9 +125,6 @@ body {
 .oszlop a:hover {
     color: white;
 }
-<<<<<<< HEAD
-
-
 
 /* Arc */
 
@@ -190,9 +187,9 @@ body {
 }
 
 .dzr-modal .modal-header,
-.dzr-modal .modal-footer {
+.dzr-modal .modal-footer{
   border-color: #839958;
-=======
+}
 .smink-banner{
     background-color:#105666;
             color:#f7f4d5 ;
@@ -204,6 +201,5 @@ body {
 }
 
 .smink-banner2{
-    
->>>>>>> cb2723ad0ad1aebe0c071a95f19f08066780dda2
+
 }
