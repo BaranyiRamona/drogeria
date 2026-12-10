@@ -1,5 +1,5 @@
 .haztartas{
-    background-image:url(../img/haztartasbanner.jpeg);
+    background-image:url(../img/haztartasbanner.png);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: 100% ;
@@ -125,6 +125,7 @@ body {
 .oszlop a:hover {
     color: white;
 }
+<<<<<<< HEAD
 
 
 
@@ -191,4 +192,18 @@ body {
 .dzr-modal .modal-header,
 .dzr-modal .modal-footer {
   border-color: #839958;
+=======
+.smink-banner{
+    background-color:#105666;
+            color:#f7f4d5 ;
+            text-align: center;
+            padding: 8px 15px;
+            font-size:30px ;
+            letter-spacing: 0.5px;
+            height: 35px;
+}
+
+.smink-banner2{
+    
+>>>>>>> cb2723ad0ad1aebe0c071a95f19f08066780dda2
 }
