@@ -134,3 +134,84 @@ body {
     letter-spacing: 0.5px;
     height: 30px;
 }
+
+.smink-banner1{
+    background-image: url(../img/zold_banner_smink.png);
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.smink-banner-betu{
+    font-family: "Cormorant Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 20px;
+    color: beige;
+}
+
+.smink-kartya {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  background: #FAF8EA;
+  border: 1px solid #D3968C;
+  border-radius: 16px;
+}
+
+.smink-kartya img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  background: #EFEBD0;
+  border-radius: 12px;
+}
+
+.smink-kartya-belso {
+  flex: 1;
+  padding-left: 1rem;
+}
+
+.smink-kartya-belso small {
+  color: #839958;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.smink-kartya-belso h5 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  margin: 0.2rem 0;
+}
+
+.smink-kartya-belso p {
+  color: #105666;
+  font-size: 0.88rem;
+  margin-bottom: 0.6rem;
+}
+
+.smink-kartya-alja {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.smink-kartya-alja span {
+  color: #105666;
+  font-weight: 700;
+}
+
+.smink-kartya-alja button {
+  background: #0A3323;
+  color: #F7F4D5;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.smink-kartya-alja button:hover {
+  background: #105666;
+}
