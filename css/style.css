@@ -85,14 +85,12 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Lábléc */
 .footer {
     background-color: #0A3323;
     color: white;
     padding: 40px 20px;
 }
 
-/* Lábléc tartalma */
 .footer-tartalom {
     max-width: 1000px;
     margin: auto;
@@ -102,7 +100,6 @@ body {
     gap: 20px;
 }
 
-/* Oszlopok */
 .oszlop {
     flex: 1;
     min-width: 200px;
