@@ -153,8 +153,8 @@ body {
 .smink-kartya {
   display: flex;
   align-items: center;
-  padding: 1rem;
-  margin-bottom: 1.5rem;
+  padding: 16px;
+  margin-bottom: 24px;
   background: #FAF8EA;
   border: 1px solid #D3968C;
   border-radius: 16px;
@@ -170,7 +170,7 @@ body {
 
 .smink-kartya-belso {
   flex: 1;
-  padding-left: 1rem;
+  padding-left: 16px;
 }
 
 .smink-kartya-belso small {
@@ -181,14 +181,14 @@ body {
 
 .smink-kartya-belso h5 {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 1.35rem;
-  margin: 0.2rem 0;
+  font-size: 22px;
+  margin: 3px 0;
 }
 
 .smink-kartya-belso p {
   color: #105666;
-  font-size: 0.88rem;
-  margin-bottom: 0.6rem;
+  font-size: 14px;
+  margin-bottom: 10px;
 }
 
 .smink-kartya-alja {
@@ -208,10 +208,13 @@ body {
   border: none;
   padding: 6px 14px;
   border-radius: 8px;
-  font-size: 0.85rem;
+  font-size: 14px;
   font-weight: 600;
 }
 
 .smink-kartya-alja button:hover {
   background: #105666;
+}
+.smink-oldal-hatter{
+    background-color: beige;
 }
