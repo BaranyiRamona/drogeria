@@ -119,6 +119,8 @@ body {
     color: white;
 }
 
+/* smink oldal */
+
 .kicsi-banner-smink {
     background-color: #105666;
     color: #f7f4d5;
@@ -131,6 +133,14 @@ body {
 
 .smink-banner1 {
     background-image: url(../img/zold_banner_smink.png);
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.smink-banner2{
+    background-image: url(../img/sminkbanner2.png);
     height: 400px;
     background-size: cover;
     background-position: center;
