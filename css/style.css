@@ -191,3 +191,55 @@ body {
 .dzr-modal .modal-header,
 .dzr-modal .modal-footer{
   border-color: #839958;}
+
+
+/* DZR BANNER */
+.dzr-banner {
+    position: relative;
+    width: 100%;
+    max-width: 1400px;
+    margin: 30px auto 50px;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: #d6b895;
+}
+
+.dzr-banner-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.dzr-banner-content {
+    position: absolute;
+    top: 10%;
+    right: 4%;
+    width: 32%;
+    color: #30251d;
+    text-align: center;
+}
+
+.dzr-banner-content h1 {
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.dzr-banner-content p {
+    font-size: 16px;
+    margin-bottom: 22px;
+}
+
+.dzr-banner-btn {
+    background-color: #526b50;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.dzr-banner-btn:hover {
+    background-color: #354b34;
+    color: white;
+    transform: translateY(-2px);
+}
