@@ -1,21 +1,18 @@
-.banner-haztartas{
-    background-image:url(../img/haztartasbanner.png);
-    background-repeat: no-repeat;
-    background-position: center center;
-    background-size: 100%;
-    height: 200px;
-
-}
-
-.mosas{
-
-    background-image:url(../img/DZR_mosobanner.png);
+.banner-haztartas {
+    background-image: url(../img/haztartasbanner.png);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: 100%;
     height: 200px;
 }
 
+.mosas {
+    background-image: url(../img/DZR_mosobanner.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 100%;
+    height: 200px;
+}
 
 h2 {
     font-size: 36px;
@@ -30,29 +27,26 @@ h2 {
 }
 
 .kategoriak a {
-  background: #f0f3f5;
-  color: #263b50;
-  text-decoration: none;
-  padding: 13px 17px;
-  border-radius: 30px;
-  font-size: 15px;
-  transition: 0.2s;
+    background: #f0f3f5;
+    color: #263b50;
+    text-decoration: none;
+    padding: 13px 17px;
+    border-radius: 30px;
+    font-size: 15px;
+    transition: 0.2s;
 }
 
 .kategoriak a:hover {
-  background: #dceaf2;
+    background: #dceaf2;
 }
-
 
 .card {
     padding: 10px;
-
 }
 
 .hr {
     color: #0A3323;
 }
-
 
 .custom-dropdown .dropdown-item:hover {
     background-color: #D3968C;
@@ -135,7 +129,7 @@ body {
     height: 30px;
 }
 
-.smink-banner1{
+.smink-banner1 {
     background-image: url(../img/zold_banner_smink.png);
     height: 400px;
     background-size: cover;
@@ -143,7 +137,7 @@ body {
     background-repeat: no-repeat;
 }
 
-.smink-banner-betu{
+.smink-banner-betu {
     font-family: "Cormorant Garamond", serif;
     font-optical-sizing: auto;
     font-weight: 20px;
@@ -151,147 +145,137 @@ body {
 }
 
 .smink-kartya {
-  display: flex;
-  align-items: center;
-  padding: 16px;
-  margin-bottom: 24px;
-  background: #FAF8EA;
-  border: 1px solid #D3968C;
-  border-radius: 16px;
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    margin-bottom: 24px;
+    background: #FAF8EA;
+    border: 1px solid #D3968C;
+    border-radius: 16px;
 }
 
 .smink-kartya img {
-  width: 90px;
-  height: 90px;
-  object-fit: cover;
-  background: #EFEBD0;
-  border-radius: 12px;
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    background: #EFEBD0;
+    border-radius: 12px;
 }
 
 .smink-kartya-belso {
-  flex: 1;
-  padding-left: 16px;
+    flex: 1;
+    padding-left: 16px;
 }
 
 .smink-kartya-belso small {
-  color: #839958;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+    color: #839958;
+    font-weight: 700;
+    letter-spacing: 0.08em;
 }
 
 .smink-kartya-belso h5 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 22px;
-  margin: 3px 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    margin: 3px 0;
 }
 
 .smink-kartya-belso p {
-  color: #105666;
-  font-size: 14px;
-  margin-bottom: 10px;
+    color: #105666;
+    font-size: 14px;
+    margin-bottom: 10px;
 }
 
 .smink-kartya-alja {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .smink-kartya-alja span {
-  color: #105666;
-  font-weight: 700;
+    color: #105666;
+    font-weight: 700;
 }
 
 .smink-kartya-alja button {
-  background: #0A3323;
-  color: #F7F4D5;
-  border: none;
-  padding: 6px 14px;
-  border-radius: 8px;
-  font-size: 14px;
-  font-weight: 600;
+    background: #0A3323;
+    color: #F7F4D5;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
 }
 
 .smink-kartya-alja button:hover {
-  background: #105666;
+    background: #105666;
+}
+
+
+/* arc */
+
+.dzr-nav {
+    background-color: #0A3323; 
+}
+
+.cim {
+    color: #105666;            
+    border-bottom: 2px solid #839958;
+    padding-bottom: 8px;
+}
+
+.arc-card {
+    background-color: #ffffff;
+    border: 1px solid #839958; 
+}
+
+.arc-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.arc {
+    font-weight: bold;
+    font-size: 18px;
+    color: #105666;           
+}
+
+/* Kosárba gomb */
+.arc-btn {
+    background-color: #D3968C; 
+    color: #0A3323;
+    font-weight: 500;
+    border: none;
+}
+
+.dzr-btn:hover {
+    background-color: #839958; 
+    color: #ffffff;
 }
 
 /* Részletek gomb */
 .dzr-btn-reszletek {
-  background-color: transparent;
-  color: #105666;            
-  border: 1px solid #105666;
+    background-color: transparent;
+    color: #105666;            
+    border: 1px solid #105666;
 }
 
 .dzr-btn-reszletek:hover {
-  background-color: #105666;
-  color: #ffffff;
+    background-color: #105666;
+    color: #ffffff;
 }
 
 /* Felugró ablak */
 .dzr-modal {
-  background-color: #F7F4D5; 
-  color: #0A3323;
-  border: 2px solid #0A3323;
+    background-color: #F7F4D5; 
+    color: #0A3323;
+    border: 2px solid #0A3323;
 }
 
 .dzr-modal .modal-header,
-.dzr-modal .modal-footer{
-  border-color: #839958;}
-
-
-/* DZR BANNER */
-.dzr-banner {
-    position: relative;
-    width: 100%;
-    max-width: 1400px;
-    margin: 30px auto 50px;
-    overflow: hidden;
-    border-radius: 15px;
-    background-color: #d6b895;
+.dzr-modal .modal-footer {
+    border-color: #839958;
 }
 
-.dzr-banner-img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
-.dzr-banner-content {
-    position: absolute;
-    top: 10%;
-    right: 4%;
-    width: 32%;
-    color: #30251d;
-    text-align: center;
-}
-
-.dzr-banner-content h1 {
-    font-size: 42px;
-    font-weight: 600;
-    margin-bottom: 15px;
-}
-
-.dzr-banner-content p {
-    font-size: 16px;
-    margin-bottom: 22px;
-}
-
-.dzr-banner-btn {
-    background-color: #526b50;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 25px;
-    transition: 0.3s;
-}
-
-.dzr-banner-btn:hover {
-    background-color: #354b34;
-    color: white;
-    transform: translateY(-2px);
-}
-
-.smink-oldal-hatter{
+.smink-oldal-hatter {
     background-color: beige;
 }
-
