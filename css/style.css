@@ -1,20 +1,11 @@
-.banner-haztartas{
-    background-image:url(../img/haztartasbanner.png);
+.banner-haztartas {
+    background-image: url(../img/haztartasbanner.png);
     background-repeat: no-repeat;
     background-position: center center;
-    background-size: 100% ;
-    height: 200px;
-
-}
-
-.mosas{
-
-    background-image:url(../img/DZR_mosobanner.png);
-    background-repeat: no-repeat;
-    background-position: center center;
-    background-size: 100% ;
+    background-size: 100%;
     height: 200px;
 }
+
 
 .illatositok{
   background-image: url(../img/illatosito\ banner.png);
@@ -26,42 +17,48 @@
 
 
 
-h2 {
-  font-size: 36px;
-  color: #173653;
-  margin-bottom: 45px;
+.mosas {
+    background-image: url(../img/DZR_mosobanner.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 100%;
+    height: 200px;
 }
 
-.kategoriak{
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+
+h2 {
+    font-size: 36px;
+    color: #173653;
+    margin-bottom: 45px;
+}
+
+.kategoriak {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
 .kategoriak a {
-  background: #f0f3f5;
-  color: #263b50;
-  text-decoration: none;
-  padding: 13px 17px;
-  border-radius: 30px;
-  font-size: 15px;
-  transition: 0.2s;
+    background: #f0f3f5;
+    color: #263b50;
+    text-decoration: none;
+    padding: 13px 17px;
+    border-radius: 30px;
+    font-size: 15px;
+    transition: 0.2s;
 }
 
 .kategoriak a:hover {
-  background: #dceaf2;
+    background: #dceaf2;
 }
-    
 
-.card{
+.card {
     padding: 10px;
-    
 }
 
-.hr{
+.hr {
     color: #0A3323;
 }
-
 
 .custom-dropdown .dropdown-item:hover {
     background-color: #D3968C;
@@ -96,13 +93,11 @@ body {
     font-family: Arial, sans-serif;
 }
 
-
 .footer {
     background-color: #0A3323;
     color: white;
     padding: 40px 20px;
 }
-
 
 .footer-tartalom {
     max-width: 1000px;
@@ -112,7 +107,6 @@ body {
     flex-wrap: wrap;
     gap: 20px;
 }
-
 
 .oszlop {
     flex: 1;
@@ -137,66 +131,275 @@ body {
     color: white;
 }
 
+/* smink oldal */
+
+.kicsi-banner-smink {
+    background-color: #105666;
+    color: #f7f4d5;
+    text-align: center;
+    padding: 8px 15px;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    height: 30px;
+}
+
+.smink-banner1 {
+    background-image: url(../img/zold_banner_smink.png);
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.smink-banner2{
+    background-image: url(../img/sminkbanner2.png);
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.smink-banner-betu {
+    font-family: "Cormorant Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 20px;
+    color: beige;
+}
+
+.smink-kartya {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    margin-bottom: 24px;
+    background: #FAF8EA;
+    border: 1px solid #D3968C;
+    border-radius: 16px;
+}
+
+.smink-kartya img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    background: #EFEBD0;
+    border-radius: 12px;
+}
+
+.smink-kartya-belso {
+    flex: 1;
+    padding-left: 16px;
+}
+
+.smink-kartya-belso small {
+    color: #839958;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.smink-kartya-belso h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    margin: 3px 0;
+}
+
+.smink-kartya-belso p {
+    color: #105666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.smink-kartya-alja {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.smink-kartya-alja span {
+    color: #105666;
+    font-weight: 700;
+}
+
+.smink-kartya-alja button {
+    background: #0A3323;
+    color: #F7F4D5;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.smink-kartya-alja button:hover {
+    background: #105666;
+}
+
+
+/* ARCÁPOLÁS - Zoé*/
 
 .dzr-nav {
-  background-color: #0A3323; 
+    background-color: #0A3323;
+}
+
+.arc-banner {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.arc-banner-img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.arc-banner-content {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    text-align: right;
+    max-width: 450px;
+}
+
+.arc-banner-content h1 {
+    color: #0A3323;
+    font-size: 25px;
+}
+
+.arc-banner-content p {
+    color: #105666;
+    margin-bottom: 10px;
+}
+
+.arc-banner-btn,
+.arc-btn {
+    background-color: #0A3323;
+    color: white;
+    border: none;
+}
+
+.arc-banner-btn:hover,
+.arc-btn:hover {
+    background-color: #839958;
+    color: white;
 }
 
 .cim {
-  color: #105666;            
-  border-bottom: 2px solid #839958;
-  padding-bottom: 8px;
+    color: #0A3323;
+    border-bottom: 2px solid #839958;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    font-weight: bold;
 }
 
 .arc-card {
-  background-color: #ffffff;
-  border: 1px solid #839958; 
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.arc-card:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    transform: translateY(-4px);
 }
 
 .arc-card img {
-  height: 220px;
-  object-fit: cover;
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    padding: 10px;
 }
 
-.arc {
-  font-weight: bold;
-  font-size: 18px;
-  color: #105666;           
+.arc-card .card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
 }
 
-/* Kosárba gomb */
-.arc-btn {
-  background-color: #D3968C; 
-
-  color: #0A3323;
-  font-weight: 500;
-  border: none;
+.arc-card .card-title {
+    color: #0A3323;
+    font-size: 20px;
+    font-weight: bold;
+    min-height: 48px;
 }
 
-.dzr-btn:hover {
-  background-color: #839958; 
-  color: #ffffff;
+.ar {
+    color: #105666;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: auto;
+    margin-bottom: 12px;
 }
 
-/* Részletek gomb */
-.dzr-btn-reszletek {
-  background-color: transparent;
-  color: #105666;            
-  border: 1px solid #105666;
+.arc-btn-reszletek {
+    background-color: white;
+    color: #0A3323;
+    border: 1px solid #0A3323;
 }
 
-.dzr-btn-reszletek:hover {
-  background-color: #105666;
-  color: #ffffff;
+.arc-btn-reszletek:hover {
+    background-color: #0A3323;
+    color: white;
 }
 
-/* Felugró ablak */
 .dzr-modal {
-  background-color: #F7F4D5; 
-  color: #0A3323;
-  border: 2px solid #0A3323;
+    background-color: #F5F5F0;
+    color: #0A3323;
+    border: 1px solid #839958;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 }
 
-.dzr-modal .modal-header,
-.dzr-modal .modal-footer{
-  border-color: #839958;}
+.dzr-modal .modal-title {
+    color: #0A3323;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.dzr-modal .modal-body {
+    padding: 25px;
+    line-height: 1.7;
+}
+
+.dzr-modal .modal-body p {
+    color: #355344;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.dzr-modal .modal-body strong {
+    color: #0A3323;
+    font-size: 16px;
+}
+
+.dzr-modal .modal-body .arc {
+    color: #839958;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.dzr-modal .modal-body img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.dzr-modal .btn {
+    border-radius: 25px;
+    padding: 9px 22px;
+    transition: 0.3s;
+}
+
+/* ARCÁPOLÁS VÉGE */
+
+
+
+.smink-oldal-hatter {
+    background-color: beige;
+}

@@ -4,146 +4,287 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DZR - Arcápolás</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="js/app.js">
+    <title>DZR - Arcápolás</title>
 </head>
 
 <body>
     <script src="js/app.js"></script>
+
     <header>
         <script>
             includeHtml('header');
         </script>
     </header>
+
     <main>
         <div class="container mt-4 mb-5">
-            <h2 class="mb-4 cim">Arcápolás</h2>
 
-            <div class="row">
+            <section class="arc-banner">
+                <img src="img/ArcapolasBanner.jpg" alt="DZR arcápolási termékcsalád" class="arc-banner-img">
+                <div class="arc-banner-content">
+                    <h1>Fedezd fel a DZR világát!</h1>
+                    <p>Találd meg a bőröd számára tökéletes arcápolási rutint.</p>
+                    <a href="#termekek" class="btn arc-banner-btn">Termékek megtekintése</a>
+                </div>
+            </section>
 
+            <h2 class="cim">Arcápolási termékek</h2>
+
+            <div class="row" id="termekek">
                 <div class="col-md-4 mb-4">
-                    <div class="card arc-card">
-                        <img src="img/DZR_Cleanse81.png" class="card-img-top" alt="DZR_Cleanse81">
+                    <div class="card arc-card h-100">
+                        <img src="img/DZR_Cleanse81.png" class="card-img-top" alt="DZR Cleanse">
                         <div class="card-body">
-                            <h5 class="card-title"></h5>
-                            <p class="card-text"></p>
-                            <p class="ar"></p>
+                            <h5 class="card-title">Arclemosó</h5>
+                            <p class="ar">3 590 Ft</p>
                             <a href="#" class="btn arc-btn">Kosárba</a>
-                            <button type="button" class="btn dzr-btn-reszletek" data-bs-toggle="modal"
-                                data-bs-target="#termek1">
-                                Részletek
-                            </button>
+                            <button type="button" class="btn arc-btn-reszletek mt-2" data-bs-toggle="modal" data-bs-target="#termek1">Részletek</button>
                         </div>
                     </div>
                 </div>
 
                 <div class="col-md-4 mb-4">
-                    <div class="card arc-card">
-                        <img src="img/DZR_BarrierCream.png" class="card-img-top" alt="DZR_BarrierCream">
+                    <div class="card arc-card h-100">
+                        <img src="img/DZR_BarrierCream.png" class="card-img-top" alt="DZR Barrier Cream">
                         <div class="card-body">
                             <h5 class="card-title">Barrier Krém</h5>
-                            <p class="card-text"></p>
                             <p class="ar">2 790 Ft</p>
                             <a href="#" class="btn arc-btn">Kosárba</a>
-                            <button type="button" class="btn dzr-btn-reszletek" data-bs-toggle="modal"
-                                data-bs-target="#termek2">
-                                Részletek
-                            </button>
+                            <button type="button" class="btn arc-btn-reszletek mt-2" data-bs-toggle="modal" data-bs-target="#termek2">Részletek</button>
                         </div>
                     </div>
                 </div>
 
                 <div class="col-md-4 mb-4">
-                    <div class="card arc-card">
-                        <img src="kepek/szerum.jpg" class="card-img-top" alt="C-vitamin szérum">
+                    <div class="card arc-card h-100">
+                        <img src="img/DZR_DailySPF50.png" class="card-img-top" alt="DZR Daily SPF 50">
                         <div class="card-body">
-                            <h5 class="card-title"></h5>
-                            <p class="card-text"></p>
+                            <h5 class="card-title">Fényvédő</h5>
                             <p class="ar">4 290 Ft</p>
                             <a href="#" class="btn arc-btn">Kosárba</a>
-                            <button type="button" class="btn dzr-btn-reszletek" data-bs-toggle="modal"
-                                data-bs-target="#termek3">
-                                Részletek
-                            </button>
+                            <button type="button" class="btn arc-btn-reszletek mt-2" data-bs-toggle="modal" data-bs-target="#termek3">Részletek</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card arc-card h-100">
+                        <img src="img/DZR_Balance02.png" class="card-img-top" alt="DZR Balance02">
+                        <div class="card-body">
+                            <h5 class="card-title">Toner</h5>
+                            <p class="ar">4 290Ft</p>
+                            <a href="#" class="btn arc-btn">Kosárba</a>
+                            <button type="button" class="btn arc-btn-reszletek mt-2" data-bs-toggle="modal" data-bs-target="#termek4">Részletek</button>
                         </div>
                     </div>
                 </div>
 
+                <div class="col-md-4 mb-4">
+                    <div class="card arc-card h-100">
+                        <img src="img/DZR_ClearN10.png" class="card-img-top" alt="DZR ClearN10">
+                        <div class="card-body">
+                            <h5 class="card-title">Niacinamid szérum</h5>
+                            <p class="ar">3 990Ft</p>
+                            <a href="#" class="btn arc-btn">Kosárba</a>
+                            <button type="button" class="btn arc-btn-reszletek mt-2" data-bs-toggle="modal" data-bs-target="#termek5">Részletek</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card arc-card h-100">
+                        <img src="img/DZR_HydraB5.png" class="card-img-top" alt="DZR HydraB5">
+                        <div class="card-body">
+                            <h5 class="card-title">Hialuronsav</h5>
+                            <p class="ar">3 490 Ft</p>
+                            <a href="#" class="btn arc-btn">Kosárba</a>
+                            <button type="button" class="btn arc-btn-reszletek mt-2" data-bs-toggle="modal" data-bs-target="#termek6">Részletek</button>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
 
         <div class="modal fade" id="termek1" tabindex="-1">
-            <div class="modal-dialog">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
                 <div class="modal-content dzr-modal">
-                    <div class="modal-header">
-                        <h5 class="modal-title"></h5>
+                    <div class="modal-header border-0">
+                        <h5 class="modal-title">DZR Cleanse 01</h5>
                         <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                     </div>
                     <div class="modal-body">
-                        <p></p>
-                        <p><strong>Használat:</strong></p>
-                        <p class="arc mb-0"></p>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn dzr-btn-reszletek" data-bs-dismiss="modal">Bezárás</button>
-                        <a href="#" class="btn arc-btn">Kosárba</a>
+                        <div class="row align-items-center g-4">
+                            <div class="col-md-5">
+                                <img src="img/DZR_Cleanse81.png" class="img-fluid" alt="DZR Cleanse 01">
+                            </div>
+                            <div class="col-md-7">
+                                <p><strong>Kinek ajánljuk?</strong></p>
+                                <p>Minden bőrtípusra, különösen érzékeny és vízhiányos bőrre.</p>
+                                <p><strong>Termékleírás:</strong></p>
+                                <p>Kíméletes tisztítás, amely tiszteletben tartja a bőrödet. Felejtsd el a tisztítás utáni feszülő, húzódó érzést! A DZR Cleanse 01 egy illatmentes, selymes állagú lemosó, amely hatékonyan távolítja el a napi szennyeződéseket, a felesleges faggyút és a fényvédőt anélkül, hogy megbontaná a bőr természetes védőrétegét. A panthenol és az allantoin már lemosás közben nyugtatja és puhává teszi az arcbőrt.</p>
+                                <p><strong>Használata:</strong></p>
+                                <p>Használd reggel és este a rutinod első lépéseként. Nyomj 1-2 pumpányit a nedves tenyeredbe, habosítsd fel, majd gyengéden masszírozd át vele a nedves arcbőrödet 30–60 másodpercig. Langyos vízzel alaposan öblítsd le.</p>
+                                <p class="arc">Kiszerelés: 150 ml</p>
+                                <a href="#" class="btn arc-btn w-100">Kosárba</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- 2. termék ablak -->
         <div class="modal fade" id="termek2" tabindex="-1">
-            <div class="modal-dialog">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
                 <div class="modal-content dzr-modal">
-                    <div class="modal-header">
-                        <h5 class="modal-title"></h5>
+                    <div class="modal-header border-0">
+                        <h5 class="modal-title">DZR BarrierCream</h5>
                         <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                     </div>
                     <div class="modal-body">
-                        <p></p>
-                        <p><strong>Használat:</strong> </p>
-                        <p class="arc mb-0"></p>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn dzr-btn-reszletek" data-bs-dismiss="modal">Bezárás</button>
-                        <a href="#" class="btn arc-btn">Kosárba</a>
+                        <div class="row align-items-center g-4">
+                            <div class="col-md-5">
+                                <img src="img/DZR_BarrierCream.png" class="img-fluid" alt="DZR Barrier Cream">
+                            </div>
+                            <div class="col-md-7">
+                                <p><strong>Kinek ajánljuk?</strong></p>
+                                <p>Normál, száraz, kombinált és érzékeny bőrre egyaránt.</p>
+                                <p><strong>Termékleírás:</strong></p>
+                                <p>Erős védőpajzs és bársonyos puhaság elnehezítés nélkül. Az egészséges bőr alapja az ép bőrbarrier. A DZR Barrier Cream bőrrokon ceramidokkal és könnyed növényi szkvalánnal erősíti meg a bőr védőrétegét, megakadályozva a vízvesztést. Bársonyosan sima állaga azonnal beszívódik, nem tömíti el a pórusokat.</p>
+                                <p><strong>Használata:</strong></p>
+                                <p>A szérumok felvitele után vigyél fel egy mogyorónyi mennyiséget az arcodra és a nyakadra. Esti rutinban ez az utolsó lépés, reggel pedig közvetlenül a fényvédő előtt használd.</p>
+                                <p class="arc">Kiszerelés: 50 ml</p>
+                                <a href="#" class="btn arc-btn w-100">Kosárba</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
 
         <div class="modal fade" id="termek3" tabindex="-1">
-            <div class="modal-dialog">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
                 <div class="modal-content dzr-modal">
-                    <div class="modal-header">
-                        <h5 class="modal-title">C-vitaminos szérum</h5>
+                    <div class="modal-header border-0">
+                        <h5 class="modal-title">DZR Daily SPF 50</h5>
                         <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                     </div>
                     <div class="modal-body">
-                        <p></p>
-                        <p><strong>Használat:</strong>     </p>
-                        <p class="arc mb-0"></p>
+                        <div class="row align-items-center g-4">
+                            <div class="col-md-5">
+                                <img src="img/DZR_DailySPF50.png" class="img-fluid" alt="DZR Daily SPF 50">
+                            </div>
+                            <div class="col-md-7">
+                                <p><strong>Kinek ajánljuk?</strong></p>
+                                <p>Minden bőrtípusra, mindennapos városi használatra és smink alá is</p>
+                                <p><strong>Termékleírás:</strong></p>
+                                <p>Maximális UV-védelem, amit valóban szeretni fogsz viselni. A leghatékonyabb anti-aging lépés a mindennapi fényvédelem. A DZR Daily SPF 50 ultrakönnyű, folyékony textúrája pillanatok alatt eltűnik a bőrön – fehér réteg, zsíros csillogás és szemcsípés nélkül. Modern UV-szűrői széles spektrumú védelmet nyújtanak az UVA- és UVB-sugarak ellen, míg az E-vitamin antioxidáns védelmet biztosít.</p>
+                                <p><strong>Használata:</strong></p>
+                                <p>A reggeli rutinod legutolsó lépéseként vidd fel bőségesen (kb. két ujjnyi mennyiségben) az arcodra, a nyakadra és a füleidre, 15 perccel napra lépés előtt. Hosszabb napon tartózkodás esetén 2 óránként frissítsd.</p>
+                                <p class="arc">Kiszerelés: 50 ml</p>
+                                <a href="#" class="btn arc-btn w-100">Kosárba</a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn dzr-btn-reszletek" data-bs-dismiss="modal">Bezárás</button>
-                        <a href="#" class="btn arc-btn">Kosárba</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="termek4" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content dzr-modal">
+                    <div class="modal-header border-0">
+                        <h5 class="modal-title">DZR Balance02</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center g-4">
+                            <div class="col-md-5">
+                                <img src="img/DZR_Balance02.png" class="img-fluid" alt="DZR Balance02">
+                            </div>
+                            <div class="col-md-7">
+                                <p><strong>Kinek ajánljuk?</strong></p>
+                                <p>Pirosodásra hajlamos, érzékeny, irritált vagy vízhiányos bőrre.</p>
+                                <p><strong>Termékleírás:</strong></p>
+                                <p>Azonnali megkönnyebbülés és hidratálás az irritált bőrnek. A DZR Balance 02 több mint egy egyszerű tonik: egy könnyed, vizes esszencia, amely pillanatok alatt helyreállítja a bőr egyensúlyát arctisztítás után. A beta-glükánés a Centella Asiatica (ázsiai gázló) kivonat látványosan csökkenti a bőrpírt, és előkészíti a bőrt a szérumok hatékonyabb felszívódására.</p>
+                                <p><strong>Használata:</strong></p>
+                                <p>Arctisztítás után önts néhány cseppet a tenyeredbe, és gyengéd, ütögető mozdulatokkal vidd fel az arcodra és a nyakadra. Nem kell lemosni – hagyd félig beszívódni, mielőtt felviszed a szérumodat.</p>
+                                <p class="arc">Kiszerelés: 120 ml</p>
+                                <a href="#" class="btn arc-btn w-100">Kosárba</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="termek5" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content dzr-modal">
+                    <div class="modal-header border-0">
+                        <h5 class="modal-title">DZR_ClearN10</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center g-4">
+                            <div class="col-md-5">
+                                <img src="img/DZR_ClearN10.png" class="img-fluid" alt="DZR ClearN10">
+                            </div>
+                            <div class="col-md-7">
+                                <p><strong>Kinek ajánljuk?</strong></p>
+                                <p>Kombinált, zsíros, tág pórusú és pattanásokra hajlamos bőrre.</p>
+                                <p><strong>Termékleírás:</strong></p>
+                                <p>Kiegyensúlyozott faggyútermelés és egységesebb bőrkép. A DZR Clear N10 a kombinált és zsíros bőr legjobb barátja. A magas, 10%-os koncentrációjú niacinamid (B3-vitamin) és a cink-PCA kombinációja szabályozza a túlzott faggyútermelést, finomítja a tág pórusok megjelenését, és segít halványítani a pattanások után maradt piros vagy barna foltokat.</p>
+                                <p><strong>Használata:</strong></p>
+                                <p>Vidd fel reggel vagy este 2-3 csepp mennyiségben a megtisztított, száraz bőrre. Más szérumokkal (például a DZR Hydra B5-tel) is bátran rétegezhető.</p>
+                                <p class="arc">Kiszerelés: 30 ml</p>
+                                <a href="#" class="btn arc-btn w-100">Kosárba</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="termek6" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content dzr-modal">
+                    <div class="modal-header border-0">
+                        <h5 class="modal-title">DZR HydraB5</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center g-4">
+                            <div class="col-md-5">
+                                <img src="img/DZR_HydraB5.png" class="img-fluid" alt="DZR HydraB5">
+                            </div>
+                            <div class="col-md-7">
+                                <p><strong>Kinek ajánljuk?</strong></p>
+                                <p>Bármely bőrtípusra, amely extra hidratálásra vágyik (zsíros, vízhiányos bőrre is ideális).</p>
+                                <p><strong>Termékleírás:</strong></p>
+                                <p>Intenzív nedvességpótlás a telt, rugalmas arcbőrért. Ha a bőröd fakónak tűnik vagy húzódik, a DZR Hydra B5 azonnali megoldást nyújt. A különböző molekulasúlyú hialuronsavak a bőr több rétegében kötik meg a nedvességet, míg a B5-vitamin (panthenol) segíti a regenerációt. Ragacsos utóérzet nélkül, pillanatok alatt felszívódik.</p>
+                                <p><strong>Használata:</strong></p>
+                                <p>Használd reggel és/vagy este a tonik után, még enyhén nedves bőrre. Cseppents 2-3 cseppet az arcodra, oszlasd el egyenletesen, majd zárd le a hidratálást a DZR Barrier Creammel.</p>
+                                <p class="arc">Kiszerelés: 30 ml</p>
+                                <a href="#" class="btn arc-btn w-100">Kosárba</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </main>
+
     <footer>
-            <script>
-                includeHtml('footer')
-            </script>
-        </footer>
+        <script>
+            includeHtml('footer');
+        </script>
+    </footer>
 
-        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>
