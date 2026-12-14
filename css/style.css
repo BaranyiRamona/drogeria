@@ -143,30 +143,36 @@ body {
     padding: 8px 15px;
     font-size: 0.85rem;
     letter-spacing: 0.5px;
-    height: 30px;
 }
 
 .smink-banner1 {
-    background-image: url(../img/zold_banner_smink.png);
-    height: 400px;
+    background-image: url(../img/sminkbanneruj.png);
+    background-color: #143d29;
+    height: 600px;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    padding: 60px 20px;
+    margin: 24px 0;
+    border-radius: 16px;
 }
 
-.smink-banner2{
+.smink-banner2 {
     background-image: url(../img/sminkbanner2.png);
-    height: 400px;
+    height: 350px;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    margin: 32px 0 48px 0;
+    border-radius: 16px;
 }
 
 .smink-banner-betu {
     font-family: "Cormorant Garamond", serif;
-    font-optical-sizing: auto;
-    font-weight: 20px;
+    font-weight: 600;
+    font-size: 38px;
     color: beige;
+    margin: 0;
 }
 
 .smink-kartya {
@@ -179,9 +185,13 @@ body {
     border-radius: 16px;
 }
 
+.smink-kartya:hover {
+    border-color: #105666;
+}
+
 .smink-kartya img {
-    width: 90px;
-    height: 90px;
+    width: 110px;
+    height: 110px;
     object-fit: cover;
     background: #EFEBD0;
     border-radius: 12px;
@@ -229,13 +239,16 @@ body {
     border-radius: 8px;
     font-size: 14px;
     font-weight: 600;
+    cursor: pointer;
 }
 
 .smink-kartya-alja button:hover {
     background: #105666;
 }
 
-
+.smink-kartya-alja button:hover {
+    background: #105666;
+}
 /* ARCÁPOLÁS - Zoé*/
 
 .dzr-nav {
