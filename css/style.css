@@ -6,6 +6,17 @@
     height: 200px;
 }
 
+
+.illatositok{
+  background-image: url(../img/illatosito\ banner.png);
+  background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 100% ;
+    height: 200px;
+}
+
+
+
 .mosas {
     background-image: url(../img/DZR_mosobanner.png);
     background-repeat: no-repeat;
@@ -13,6 +24,7 @@
     background-size: 100%;
     height: 200px;
 }
+
 
 h2 {
     font-size: 36px;
