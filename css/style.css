@@ -25,11 +25,16 @@
     height: 200px;
 }
 
+p{
+    text-align: justify;
+    
+}
 
 h2 {
     font-size: 36px;
     color: #173653;
     margin-bottom: 45px;
+    
 }
 
 .kategoriak {
@@ -79,9 +84,7 @@ h2 {
     box-shadow: none;
 }
 
-hr {
-    color: white;
-}
+
 
 .playfair-display-uniquifier {
     font-family: "Playfair Display", serif;
@@ -223,25 +226,49 @@ body {
 .smink-kartya-alja button:hover {
   background: #105666;
 }
-/* ARCÁPOLÁS - Zoé*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ARCÁPOLÁS, TESTÁPOLÁS - Zoé*/
 
 .dzr-nav {
     background-color: #0A3323;
 }
 
-.arc-banner {
+.at-banner {
     position: relative;
     margin-bottom: 40px;
 }
 
-.arc-banner-img {
+.at-banner-img {
     width: 100%;
     height: 600px;
     object-fit: cover;
     border-radius: 12px;
 }
 
-.arc-banner-content {
+.at-banner-content {
     position: absolute;
     top: 20px;
     right: 20px;
@@ -251,28 +278,30 @@ body {
     max-width: 450px;
 }
 
-.arc-banner-content h1 {
+.at-banner-content h1 {
     color: #0A3323;
     font-size: 25px;
 }
 
-.arc-banner-content p {
+.at-banner-content p {
     color: #105666;
     margin-bottom: 10px;
 }
 
-.arc-banner-btn,
-.arc-btn {
+.at-banner-btn,
+.at-btn {
     background-color: #0A3323;
     color: white;
     border: none;
 }
 
-.arc-banner-btn:hover,
-.arc-btn:hover {
+.at-banner-btn:hover,
+.at-btn:hover {
     background-color: #839958;
     color: white;
 }
+
+/* ------------ */
 
 .cim {
     color: #0A3323;
