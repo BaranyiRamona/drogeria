@@ -136,6 +136,15 @@ body {
 
 /* smink oldal */
 
+
+.smink-banner1 {
+  width: 100%;
+  height: 360px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
 .kicsi-banner-smink {
     background-color: #105666;
     color: #f7f4d5;
@@ -226,6 +235,37 @@ body {
 .smink-kartya-alja button:hover {
   background: #105666;
 }
+
+/* smink arnyalatok */
+
+.arnyalatok{
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1px solid #0A3323;
+}
+
+
+.megtekintes-gomb-smink {
+  display: block;
+  width: 100%;
+  padding: 6px 14px;
+  border: 1px solid #D3968C;
+  border-radius: 50px;
+  background-color: transparent;
+  color: #0A3323;
+  font-size: 14px;
+  text-align: center;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.megtekintes-gomb-smink:hover {
+  background-color: #D3968C;
+  color: #FAF8EA;
+}
+
 
 
 
