@@ -4,16 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
-        rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <title>DZR - Parfümök</title>
 </head>
 
 <body class="parfum-oldal">
+
     <script src="js/app.js"></script>
     <header>
         <script>
@@ -21,12 +21,365 @@
         </script>
     </header>
 
-<div class="container">
-    <main>
-        
-    </main>
-</div>
+    <div class="parfum-banner"></div>
 
+    <div class="container">
+        <main>
+            <div class="row g-4 mt-2">
+                <h1 class="text-center">Női parfümök és testpermetek</h1>
+                <hr>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="parfum-kartya">
+                        <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal"
+                            data-bs-target="#modalParfum1">
+                            Megtekintés
+                        </button>
+                        <img src="img/magass_viragos_parfum.png" alt="Fiore Bella">
+                        <div class="parfum-kartya-belso">
+                            <small>VIRÁGOS • ULTRA-NŐIES</small>
+                            <h5>Fiore Bella</h5>
+                            <p>Pazar bazsarózsa és jázmin, aranyszínű magassarkú üvegben.</p>
+                            <div class="parfum-kartya-alja">
+                                <span>24 990 Ft</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="parfum-kartya">
+                        <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal"
+                            data-bs-target="#modalParfum2">
+                            Megtekintés
+                        </button>
+                        <img src="img/noi_vanilias_testpermet.png" alt="Ambre & Vanille">
+                        <div class="parfum-kartya-belso">
+                            <small>KELETI • MELEG • BALZSAMOS</small>
+                            <h5>Ambre & Vanille</h5>
+                            <p>Aranyló borostyán, gazdag Bourbon vanília.</p>
+                            <div class="parfum-kartya-alja">
+                                <span>21 990 Ft</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="parfum-kartya">
+                        <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal"
+                            data-bs-target="#modalParfum3">
+                            Megtekintés
+                        </button>
+                        <img src="img/viola_noi_parfum.png" alt="Viola For Her">
+                        <div class="parfum-kartya-belso">
+                            <small>VIRÁGOS • POROS-LÁGY</small>
+                            <h5>Viola For Her</h5>
+                            <p>Lágy ibolya és finom tavaszi virágok púderes harmóniája.</p>
+                            <div class="parfum-kartya-alja">
+                                <span>16 490 Ft</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="parfum-kartya">
+                        <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal"
+                            data-bs-target="#modalParfum4">
+                            Megtekintés
+                        </button>
+                        <img src="img/virag_noi_testpermet.png" alt="Flore Verdure">
+                        <div class="parfum-kartya-belso">
+                            <small>VIRÁGOS • FRISS • TAVASZI</small>
+                            <h5>Flore Verdure</h5>
+                            <p>Orgona, friss kerti rózsa és tavaszi virágok lágy fuvallata.</p>
+                            <div class="parfum-kartya-alja">
+                                <span>15 990 Ft</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h1 class="text-center">Férfi parfümök</h1>
+                <hr>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="parfum-kartya">
+                        <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal"
+                            data-bs-target="#modalParfum5">
+                            Megtekintés
+                        </button>
+                        <img src="img/viola_ferfi_parfum.png" alt="Viola Homme">
+                        <div class="parfum-kartya-belso">
+                            <small>FÁS • FÜSTÖS • INTENZÍV</small>
+                            <h5>Viola Homme</h5>
+                            <p>Füstös ibolya, bőr és cédrusfa az elegáns úriembereknek.</p>
+                            <div class="parfum-kartya-alja">
+                                <span>18 290 Ft</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="parfum-kartya">
+                        <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal"
+                            data-bs-target="#modalParfum6">
+                            Megtekintés
+                        </button>
+                        <img src="img/ferfi_parfum_vanilia.png" alt="Aura Masculine">
+                        <div class="parfum-kartya-belso">
+                            <small>FÁS • FŰSZERES • FÉRFI</small>
+                            <h5>Aura Masculine</h5>
+                            <p>Érett citrusok, tölgy és meleg borostyán az igazi karizmáért.</p>
+                            <div class="parfum-kartya-alja">
+                                <span>19 890 Ft</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="parfum-kartya">
+                        <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal"
+                            data-bs-target="#modalParfum7">
+                            Megtekintés
+                        </button>
+                        <img src="img/ferfi_fas_kevert_parfum.png" alt="DZR Bois Sombre & Ambre">
+                        <div class="parfum-kartya-belso">
+                            <small>FÁS • ÁMBRÁS • FŰSZERES</small>
+                            <h5>DZR Bois Sombre & Ambre</h5>
+                            <p>Sötét nemesfa, meleg borostyán, fekete bors és friss gyógynövények.</p>
+                            <div class="parfum-kartya-alja">
+                                <span>26 490 Ft</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="parfum-kartya">
+                        <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal"
+                            data-bs-target="#modalParfum8">
+                            Megtekintés
+                        </button>
+                        <img src="img/ferfi_fas_parfum.png" alt="DZR Bois Noble">
+                        <div class="parfum-kartya-belso">
+                            <small>TISZTA FÁS • MÉLY • FÉRFI</small>
+                            <h5>DZR Bois Noble</h5>
+                            <p>Száraz cédrus, tölgyfakéreg, szantálfa és földes vetiver.</p>
+                            <div class="parfum-kartya-alja">
+                                <span>24 990 Ft</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 1. Fiore Bella -->
+            <div class="modal fade" id="modalParfum1" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title font-serif">Fiore Bella – Eau de Parfum (100 ml)</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body pt-0">
+                            <p class="text-uppercase text-muted small fw-bold">Virágos • Romantikus • Extravagáns</p>
+                            <p>A legtisztább nőiesség ünneplése: érzéki bazsarózsa, harmatos rózsaszirmok és bódító
+                                jázmin elegáns tánca.</p>
+                            <div class="illatjegyek my-3 p-3 bg-light rounded">
+                                <p class="mb-1"><strong>Fejjegy:</strong> Bazsarózsa, bergamott, lédús körte</p>
+                                <p class="mb-1"><strong>Szívjegy:</strong> Damaszkuszi rózsa, jázmin, hortenzia</p>
+                                <p class="mb-0"><strong>Alapjegy:</strong> Fehér pézsma, szantálfa, lágy vanília</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="fs-5 fw-bold">24 990 Ft</span>
+                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Ambre & Vanille -->
+            <div class="modal fade" id="modalParfum2" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title font-serif">Ambre & Vanille – Eau de Parfum (100 ml)</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body pt-0">
+                            <p class="text-uppercase text-muted small fw-bold">Keleti • Meleg • Balzsamos</p>
+                            <p>Aranyló borostyán és gazdag Bourbon vanília kényeztető, meleg, balzsamos harmóniája.</p>
+                            <div class="illatjegyek my-3 p-3 bg-light rounded">
+                                <p class="mb-1"><strong>Fejjegy:</strong> Mandula, bergamott, meleg fűszerek</p>
+                                <p class="mb-1"><strong>Szívjegy:</strong> Bourbon vanília, benzoin, heliotróp</p>
+                                <p class="mb-0"><strong>Alapjegy:</strong> Borostyán, szantálfa, tonkabab</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="fs-5 fw-bold">21 990 Ft</span>
+                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Viola For Her -->
+            <div class="modal fade" id="modalParfum3" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title font-serif">Viola For Her – Eau de Parfum (100 ml)</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body pt-0">
+                            <p class="text-uppercase text-muted small fw-bold">Virágos • Púderes • Lágy</p>
+                            <p>Lágy ibolya és finom tavaszi virágok púderes harmóniája a mindennapi eleganciához.</p>
+                            <div class="illatjegyek my-3 p-3 bg-light rounded">
+                                <p class="mb-1"><strong>Fejjegy:</strong> Ibolyalevél, mandarin, zöld jegyek</p>
+                                <p class="mb-1"><strong>Szívjegy:</strong> Erdei ibolya, írisz, fehér orgona</p>
+                                <p class="mb-0"><strong>Alapjegy:</strong> Fehér pézsma, heliotróp, szantálfa</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="fs-5 fw-bold">16 490 Ft</span>
+                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Flore Verdure -->
+            <div class="modal fade" id="modalParfum4" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title font-serif">Flore Verdure – Eau de Parfum (100 ml)</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body pt-0">
+                            <p class="text-uppercase text-muted small fw-bold">Virágos • Friss • Tavaszi</p>
+                            <p>Orgona, friss kerti rózsa és tavaszi virágok lágy, üde fuvallata.</p>
+                            <div class="illatjegyek my-3 p-3 bg-light rounded">
+                                <p class="mb-1"><strong>Fejjegy:</strong> Tavaszi orgona, zöld fű, rebarbara</p>
+                                <p class="mb-1"><strong>Szívjegy:</strong> Kerti rózsa, jázmin, gyöngyvirág</p>
+                                <p class="mb-0"><strong>Alapjegy:</strong> Fehér pézsma, cédrus, lágy fás jegyek</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="fs-5 fw-bold">15 990 Ft</span>
+                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Viola Homme -->
+            <div class="modal fade" id="modalParfum5" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title font-serif">Viola Homme – Eau de Parfum (100 ml)</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body pt-0">
+                            <p class="text-uppercase text-muted small fw-bold">Fás • Füstös • Intenzív</p>
+                            <p>Füstös ibolya, bőr és cédrusfa határozott, férfias karakterrel.</p>
+                            <div class="illatjegyek my-3 p-3 bg-light rounded">
+                                <p class="mb-1"><strong>Fejjegy:</strong> Ibolyalevél, fekete bors, bergamott</p>
+                                <p class="mb-1"><strong>Szívjegy:</strong> Füstös ibolyavirág, szerecsendió, zsálya</p>
+                                <p class="mb-0"><strong>Alapjegy:</strong> Cédrusfa, finom bőr, vetiver, borostyán</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="fs-5 fw-bold">18 290 Ft</span>
+                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Aura Masculine -->
+            <div class="modal fade" id="modalParfum6" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title font-serif">Aura Masculine – Eau de Parfum (100 ml)</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body pt-0">
+                            <p class="text-uppercase text-muted small fw-bold">Fás • Fűszeres • Férfi</p>
+                            <p>Érett citrusok, tölgy és meleg borostyán magabiztos, elegáns összhangja.</p>
+                            <div class="illatjegyek my-3 p-3 bg-light rounded">
+                                <p class="mb-1"><strong>Fejjegy:</strong> Bergamott, keserűnarancs, fekete bors</p>
+                                <p class="mb-1"><strong>Szívjegy:</strong> Kardamom, cédrusfa, szerecsendió</p>
+                                <p class="mb-0"><strong>Alapjegy:</strong> Tölgyfa, ámbra, vetiver, pacsuli</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="fs-5 fw-bold">19 890 Ft</span>
+                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. DZR Bois Sombre & Ambre -->
+            <div class="modal fade" id="modalParfum7" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title font-serif">DZR Bois Sombre & Ambre – Eau de Parfum (100 ml)</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body pt-0">
+                            <p class="text-uppercase text-muted small fw-bold">Fás • Ámbrás • Fűszeres</p>
+                            <p>Sötét nemesfa, meleg borostyán, fekete bors és friss gyógynövények rétegzett illata.</p>
+                            <div class="illatjegyek my-3 p-3 bg-light rounded">
+                                <p class="mb-1"><strong>Fejjegy:</strong> Fekete bors, bergamotthéj, friss mentalevél</p>
+                                <p class="mb-1"><strong>Szívjegy:</strong> Cédrusfa, füstös tölgy, balzsamos gyanta</p>
+                                <p class="mb-0"><strong>Alapjegy:</strong> Aranyló ámbra, madagaszkári vanília, vetiver</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="fs-5 fw-bold">26 490 Ft</span>
+                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. DZR Bois Noble -->
+            <div class="modal fade" id="modalParfum8" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title font-serif">DZR Bois Noble – Eau de Parfum (100 ml)</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body pt-0">
+                            <p class="text-uppercase text-muted small fw-bold">Tiszta Fás • Mély • Férfi</p>
+                            <p>Száraz cédrus, tölgyfakéreg, szantálfa és földes vetiver letisztult, időtlen illata.</p>
+                            <div class="illatjegyek my-3 p-3 bg-light rounded">
+                                <p class="mb-1"><strong>Fejjegy:</strong> Ciprus, borókabogyó, fanyar fás jegyek</p>
+                                <p class="mb-1"><strong>Szívjegy:</strong> Atlaszcédrus, tölgyfakéreg, guajakfa</p>
+                                <p class="mb-0"><strong>Alapjegy:</strong> Szantálfa, földes vetiver, tölgymoha</p>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <span class="fs-5 fw-bold">24 990 Ft</span>
+                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
 
     <footer>
         <script>
