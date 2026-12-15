@@ -35,6 +35,17 @@
     border-radius: 16px;
 }
 
+.Hajapolas{
+    background-image: url(../img/hajapolasbanner.png);
+      background-color: #143d29;
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 20px;
+    margin: 24px 0;
+    border-radius: 16px;
+}
 
 
 .mosas {
