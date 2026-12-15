@@ -334,6 +334,7 @@ body {
     font-weight: bold;
 }
 
+/* --------------- */
 .arc-card {
     height: 100%;
     border: none;
@@ -388,6 +389,8 @@ body {
     background-color: #0A3323;
     color: white;
 }
+
+/* --------------- */
 
 .dzr-modal {
     background-color: #F5F5F0;
