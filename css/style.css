@@ -25,11 +25,16 @@
     height: 200px;
 }
 
+p{
+    text-align: justify;
+    
+}
 
 h2 {
     font-size: 36px;
     color: #173653;
     margin-bottom: 45px;
+    
 }
 
 .kategoriak {
@@ -79,9 +84,7 @@ h2 {
     box-shadow: none;
 }
 
-hr {
-    color: white;
-}
+
 
 .playfair-display-uniquifier {
     font-family: "Playfair Display", serif;
