@@ -142,17 +142,6 @@ body {
     letter-spacing: 0.5px;
 }
 
-.smink-banner1 {
-    background-image: url(../img/sminkbanneruj.png);
-    background-color: #143d29;
-    height: 600px;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    padding: 60px 20px;
-    margin: 24px 0;
-    border-radius: 16px;
-}
 
 .smink-banner2 {
     background-image: url(../img/sminkbanner2.png);
@@ -173,78 +162,66 @@ body {
 }
 
 .smink-kartya {
-    display: flex;
-    align-items: center;
-    padding: 16px;
-    margin-bottom: 24px;
-    background: #FAF8EA;
-    border: 1px solid #D3968C;
-    border-radius: 16px;
-}
-
-.smink-kartya:hover {
-    border-color: #105666;
+  display: flex;
+  flex-direction: column;
+  background: #FAF8EA;
+  border: 1px solid #D3968C;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 24px;
 }
 
 .smink-kartya img {
-    width: 110px;
-    height: 110px;
-    object-fit: cover;
-    background: #EFEBD0;
-    border-radius: 12px;
-}
-
-.smink-kartya-belso {
-    flex: 1;
-    padding-left: 16px;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: #EFEBD0;
+  border-radius: 12px;
+  margin-bottom: 14px;
 }
 
 .smink-kartya-belso small {
-    color: #839958;
-    font-weight: 700;
-    letter-spacing: 0.08em;
+  color: #839958;
+  font-weight: 700;
+  letter-spacing: 0.08em;
 }
 
 .smink-kartya-belso h5 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 22px;
-    margin: 3px 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  margin: 4px 0;
+  color: #0A3323;
 }
 
 .smink-kartya-belso p {
-    color: #105666;
-    font-size: 14px;
-    margin-bottom: 10px;
+  color: #105666;
+  font-size: 14px;
+  margin-bottom: 12px;
 }
 
 .smink-kartya-alja {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .smink-kartya-alja span {
-    color: #105666;
-    font-weight: 700;
+  color: #105666;
+  font-weight: 700;
 }
 
 .smink-kartya-alja button {
-    background: #0A3323;
-    color: #F7F4D5;
-    border: none;
-    padding: 6px 14px;
-    border-radius: 8px;
-    font-size: 14px;
-    font-weight: 600;
-    cursor: pointer;
+  background: #0A3323;
+  color: #F7F4D5;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .smink-kartya-alja button:hover {
-    background: #105666;
-}
-
-.smink-kartya-alja button:hover {
-    background: #105666;
+  background: #105666;
 }
 /* ARCÁPOLÁS - Zoé*/
 
