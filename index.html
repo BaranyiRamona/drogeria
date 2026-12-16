@@ -15,16 +15,112 @@
 
 <body class="index-hatter">
 
-    <body>
-        <script src="js/app.js"></script>
-        <header>
-            <script>
-                includeHtml('header');
-            </script>
-        </header>
-            <main class="position-relative flex-fill banner">
-        <div class="text-center text-white display-1 fw-semibold p-5 shadow">
-            
+    <script src="js/app.js"></script>
+    <header>
+        <script>
+            includeHtml('header');
+        </script>
+    </header>
+    <main class="position-relative flex-fill index-banner">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <small class="index-banner-cimke">TERMÉSZETES ÁPOLÁS & SZÉPSÉG</small>
+                    <h1 class="index-banner-cim">Mindennapi rituálék, letisztult formulákban.</h1>
+                    <p class="index-banner-szoveg">
+                        Kényeztesd magad a DZR saját márkás kollekcióival – haj-, arc- és testápolás, ragyogó smink és
+                        emlékezetes illatok és ajándékozd meg magad kiváló, sajátmárkás háztartási termékeinkkel.
+                    </p>
+                </div>
+
+                <div class="col-lg-6">
+                    <img src="img/indexbanner.png" alt="DZR Drogéria termékek" class="index-banner-kep">
+                </div>
+
+            </div>
+        </div>
+
+        <section class="container my-5">
+            <div class="mb-4">
+                <small class="index-alcim">KÍNÁLATUNK</small>
+                <h2 class="index-focim">Fedezd fel kategóriáinkat!</h2>
+            </div>
+
+            <div class="row g-3">
+
+                <div class="col-6 col-md-4 col-lg-2">
+                    <a href="hajapolas.html" class="index-link">
+                        <div class="index-kartya">
+                            <img src="img/hajvegapolo2.png" alt="Hajápolás">
+                            <h6>Hajápolás</h6>
+                            <p>Tápláló samponok és hajolajok a fényes tincsekért.</p>
+                            <span>Megtekintés →</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-2">
+                    <a href="arc.html" class="index-link">
+                        <div class="index-kartya">
+                            <img src="img/DZR_ClearN10.png" alt="Arcápolás">
+                            <h6>Arcápolás</h6>
+                            <p>Könnyed szérumok és hidratáló krémek minden napra.</p>
+                            <span>Megtekintés →</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-2">
+                    <a href="test.html" class="index-link">
+                        <div class="index-kartya">
+                            <img src="img/DZR-Seal Salt&RosemaryTestradir.png" alt="Testápolás">
+                            <h6>Testápolás</h6>
+                            <p>Bársonyos testápolók és selymes olajok a puha bőrért.</p>
+                            <span>Megtekintés →</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-2">
+                    <a href="takaritasestisztitas.html" class="index-link">
+                        <div class="index-kartya">
+                            <img src="img/Tisztapamutillatosito.png" alt="Tisztítás">
+                            <h6>Tisztítás</h6>
+                            <p>Gyengéd arclemosók és frissítő micellás vizek.</p>
+                            <span>Megtekintés →</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-2">
+                    <a href="kozmetika.html" class="index-link">
+                        <div class="index-kartya">
+                            <img src="img/dzr_highlighter.png" alt="Smink">
+                            <h6>Smink</h6>
+                            <p>Természetes ragyogás ajakolajokkal, rúzsokkal és pirosítókkal.</p>
+                            <span>Megtekintés →</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-2">
+                    <a href="parfum.html" class="index-link">
+                        <div class="index-kartya">
+                            <img src="img/viola_ferfi_es_noi_paros_szett.png" alt="Parfümök">
+                            <h6>Parfümök</h6>
+                            <p>Karakteres Eau de Parfum illatok nappalra és estére.</p>
+                            <span>Megtekintés →</span>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="kedvezmeny-sav text-center my-4">
+            <button type="button" class="btn sorsolo-gomb" onclick="sorsol()">
+                Napi kedvezmény sorsolása
+            </button>
         </div>
     </main>
 
@@ -36,15 +132,28 @@
 
 
 
-        <footer>
-            <script>
-                includeHtml('footer')
-            </script>
-        </footer>
+    <footer>
+        <script>
+            includeHtml('footer')
+        </script>
+    </footer>
 
-        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 
-    </body>
+    <script>
+        function sorsol() {
+            let szam = Math.floor(Math.random() * 3) + 1;
+
+            if (szam === 1) {
+                alert("5% kedvezményt nyertél!");
+            } else if (szam === 2) {
+                alert("10% kedvezményt nyertél!");
+            } else {
+                alert("Ingyenes szállítást nyertél!");
+            }
+        }
+    </script>
+</body>
 
 </html>
