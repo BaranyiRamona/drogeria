@@ -1,11 +1,351 @@
 <!DOCTYPE html>
 <html lang="hu">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hajápolás </title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>DZR - Mosás</title>
 </head>
+
 <body>
-    
+    <script src="js/app.js"></script>
+    <header>
+        <script>
+            includeHtml('header');
+        </script>
+    </header>
+    <main class="position-relative flex-fill Hajapolas img-fluid">
+    </main>
+
+    <hr>
+    <h2 class="playfair-display-uniquifier">
+        <center> Hajápolás </center>
+    </h2>
+    <div class="kategoriak">
+        <div class="mx-auto">
+            <a href="mosas.html">Mosás</a>
+            <a href="takaritasestisztitas.html">Takaritás és Tisztitás</a>
+            <a href="illatosito.html">Illatositó</a>
+            <a href="mosogatas.html">Mosogatás</a>
+        </div>
+    </div>
+    <br>
+    <div class="row" id="Hajapolas">
+        <div class="col-md-4 mb-4">
+            <div class="card arc-card h-100">
+                <img src="img/argánolaj.png" class="card-img-top" alt="DZR Argánolajos Tápláló Sampon ">
+                <div class="card-body">
+                    <h5 class="card-title">DZR Argánolajos Tápláló Sampon</h5>
+                    <p class="ar">3500 Ft</p>
+                    <a href="#" class="btn arc-btn">Kosárba</a>
+                    <button type="button" class="btn arc-btn-reszletek mt-2" data-bs-toggle="modal"
+                        data-bs-target="#hajapolas1">Részletek</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card arc-card h-100">
+                <img src="img/keratinosregeneralo.png" class="card-img-top" alt="DZR Keratinos Regeneráló Hajbalzsam">
+                <div class="card-body">
+                    <h5 class="card-title">DZR Keratinos Regeneráló Hajbalzsam</h5>
+                    <p class="ar">3500 Ft</p>
+                    <a href="#" class="btn arc-btn">Kosárba</a>
+                    <button type="button" class="btn arc-btn-reszletek mt-2" data-bs-toggle="modal"
+                        data-bs-target="#hajapolas2">Részletek</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card arc-card h-100">
+                <img src="img/melyhidratalo.png" class="card-img-top"
+                    alt="DZR Mélyhidratáló Hajpakolás (Shea vaj & Kókusz)">
+                <div class="card-body">
+                    <h5 class="card-title">DZR Mélyhidratáló Hajpakolás (Shea vaj & Kókusz)</h5>
+                    <p class="ar">3500 Ft</p>
+                    <a href="#" class="btn arc-btn">Kosárba</a>
+                    <button type="button" class="btn arc-btn-reszletek mt-2" data-bs-toggle="modal"
+                        data-bs-target="#hajapolas3">Részletek</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row" id="illatosito">
+        <div class="col-md-4 mb-4">
+            <div class="card arc-card h-100">
+                <img src="img/hovedo.png" class="card-img-top" alt="DZR Hővédő és Fényfokozó Hajspray ">
+                <div class="card-body">
+                    <h5 class="card-title">DZR Hővédő és Fényfokozó Hajspray</h5>
+                    <p class="ar">3500 Ft</p>
+                    <a href="#" class="btn arc-btn">Kosárba</a>
+                    <button type="button" class="btn arc-btn-reszletek mt-2" data-bs-toggle="modal"
+                        data-bs-target="#hajapolas4">Részletek</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card arc-card h-100">
+                <img src="img/hajvegapolo.png" class="card-img-top"
+                    alt="DZR Hajvégápoló Elixír (Makadámia & E-vitamin)">
+                <div class="card-body">
+                    <h5 class="card-title">DZR Hajvégápoló Elixír (Makadámia & E-vitamin)</h5>
+                    <p class="ar">3500 Ft</p>
+                    <a href="#" class="btn arc-btn">Kosárba</a>
+                    <button type="button" class="btn arc-btn-reszletek mt-2" data-bs-toggle="modal"
+                        data-bs-target="#hajapolas5">Részletek</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card arc-card h-100">
+                <img src="img/rozmaringosfejbor.png" class="card-img-top"
+                    alt="DZR Rozmaringos Fejbőrfrissítő és Hajerősítő Tonik">
+                <div class="card-body">
+                    <h5 class="card-title">DZR Rozmaringos Fejbőrfrissítő és Hajerősítő Tonik</h5>
+                    <p class="ar">3500 Ft</p>
+                    <a href="#" class="btn arc-btn">Kosárba</a>
+                    <button type="button" class="btn arc-btn-reszletek mt-2" data-bs-toggle="modal"
+                        data-bs-target="#hajapolas6">Részletek</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="hajapolas1" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content dzr-modal">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title">DZR Argánolajos Tápláló Sampon</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-5">
+                            <img src="img/argánolaj.png" class="img-fluid" alt="DZR Argánolajos Tápláló Sampon">
+                        </div>
+                        <div class="col-md-7">
+                            <p><strong>Kinek ajánljuk?</strong></p>
+                            <p>Mindenkinek, aki száraz, töredezett vagy fénytelen hajjal küzd, és gyengéd, mégis
+                                mélytápláló tisztítást keres a mindennapi hajmosáshoz. Különösen ajánlott festett,
+                                hőkezelt vagy igénybevett hajtípusra, ahol fontos a hajszálak rugalmasságának és
+                                természetes ragyogásának visszaállítása.</p>
+                            <p><strong>Termékleírás:</strong></p>
+                            <p>A DZR Argánolajos Tápláló Sampon hidegen sajtolt marokkói argánolajjal és
+                                B5-provitaminnal gazdagított formulája kíméletesen tisztítja a fejbőrt és a hajszálakat
+                                anélkül, hogy elnehezítené őket. Mélyen hidratálja a hajszerkezetet, csökkenti a
+                                szöszösödést, és selymes puhaságot, valamint egészséges fényt ad a hajnak már az első
+                                használat után. Szilikon- és parabénmentes összetétele óvja a fejbőr természetes
+                                egyensúlyát.</p>
+                            <p><strong>Használata:</strong></p>
+                            <p>Vigyél fel egy mogyorónyi mennyiséget a nedves hajra és fejbőrre, gyengéden masszírozd
+                                be, amíg dús habot nem képez, majd langyos vízzel alaposan öblítsd ki! Szükség esetén
+                                ismételd meg a folyamatot.</p>
+                            <p class="arc">400 ml </p>
+                            <a href="#" class="btn arc-btn w-100">Kosárba</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="hajapolas2" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content dzr-modal">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title">DZR Keratinos Regeneráló Hajbalzsam</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-5">
+                            <img src="img/keratinosregeneralo.png" class="img-fluid"
+                                alt="DZR Keratinos Regeneráló Hajbalzsam">
+                        </div>
+                        <div class="col-md-7">
+                            <p><strong>Kinek ajánljuk?</strong></p>
+                            <p>Mindenkinek, aki könnyen kifésülhető, sima és selymes tapintású hajra vágyik hajmosás
+                                után. Különösen ajánlott hosszú, gubancolódásra hajlamos, vegyileg kezelt vagy
+                                gyakran formázott hajra, amely extra védelmet és szerkezetjavító ápolást igényel.
+                            </p>
+                            <p><strong>Termékleírás:</strong></p>
+                            <p>A DZR Keratinos Regeneráló Hajbalzsam folyékony keratinnal és növényi aminosavakkal
+                                tölti fel a hajszálak sérült részeit, segít megelőzni a hajvégek töredezését és a
+                                statikus feltöltődést. Kíméletes, mégis gazdag krémes textúrája lezárja a haj külső
+                                hámrétegét, így a haj azonnal kezelhetővé, puhává és tükörfényessé válik elnehezítés
+                                nélkül.</p>
+                            <p><strong>Használata:</strong></p>
+                            <p>Hajmosás után nyomkodd ki a felesleges vizet a hajadból, majd oszlass el egy
+                                megfelelő mennyiségű balzsamot a hajhosszon és a hajvégeken! Hagyd hatni 2–3 percig,
+                                végül alaposan öblítsd ki langyos vízzel.</p>
+                            <p class="arc">350 ml </p>
+                            <a href="#" class="btn arc-btn w-100">Kosárba</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="hajapolas3" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content dzr-modal">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title">DZR Mélyhidratáló Hajpakolás (Shea vaj & Kókusz)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-5">
+                            <img src="img/melyhidratalo.png" class="img-fluid"
+                                alt="DZR Mélyhidratáló Hajpakolás (Shea vaj & Kókusz)">
+                        </div>
+                        <div class="col-md-7">
+                            <p><strong>Kinek ajánljuk?</strong></p>
+                            <p>Mindenkinek, aki intenzív, szalonminőségű regenerálást szeretne nyújtani erősen
+                                kiszáradt, roncsolt vagy fakó hajának. Különösen ajánlott göndör, hullámos vagy
+                                szőkített hajra, amelynek heti rendszerességgel szüksége van mélyreható
+                                táplálásra.</p>
+                            <p><strong>Termékleírás:</strong></p>
+                            <p>A DZR Mélyhidratáló Hajpakolás finomítatlan shea vaj és szűz kókuszolaj
+                                kombinációjával táplálja és erősíti a hajszálakat a gyökerektől a végekig.
+                                Gazdag, tápláló formulája helyreállítja a haj nedvességtartalmát, visszaadja
+                                rugalmasságát és tartását, miközben lágy, természetes illatot hagy a hajon.</p>
+                            <p><strong>Használata:</strong></p>
+                            <p>Heti 1–2 alkalommal vidd fel a megmosott, törölközőszáraz hajra a hajtöveket
+                                kihagyva! Fésüld át ritka fogú fésűvel, hagyd hatni 10–15 percig (meleg
+                                törölközőbe csavarva még intenzívebb a hatás), majd bő vízzel alaposan öblítsd
+                                le.</p>
+                            <p class="arc">250 ml </p>
+                            <a href="#" class="btn arc-btn w-100">Kosárba</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="hajapolas4" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content dzr-modal">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title">DZR Hővédő és Fényfokozó Hajspray</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-5">
+                            <img src="img/hovedo.png" class="img-fluid" alt="DZR Hővédő és Fényfokozó Hajspray">
+                        </div>
+                        <div class="col-md-7">
+                            <p><strong>Kinek ajánljuk?</strong></p>
+                            <p>Mindenkinek, aki rendszeresen használ hajszárítót, hajvasalót vagy
+                                hajsütővasat, és szeretné megóvni haját a hőkárosodástól és a kiszáradástól.
+                                Különösen ajánlott vékony szálú és normál hajra is, mivel ultrakönnyű állaga
+                                nem hagy ragacsos vagy zsíros érzetet.</p>
+                            <p><strong>Termékleírás:</strong></p>
+                            <p>A DZR Hővédő és Fényfokozó Hajspray láthatatlan védőréteget képez a hajszálak
+                                körül, amely akár 230 °C-ig védi a hajat a formázóeszközök okozta
+                                hőhatásoktól. E-vitaminnal és selyemproteinnel dúsított formulája
+                                megakadályozza a nedvességvesztést, csökkenti a szöszösödést, és
+                                természetes, egészséges ragyogást biztosít a frizurának egész nap.</p>
+                            <p><strong>Használata:</strong></p>
+                            <p>Permetezd egyenletesen a nedves hajra hajszárítás előtt, vagy száraz hajra
+                                közvetlenül a hajvasalás, illetve göndörítés előtt kb. 15–20 cm távolságból!
+                                Ne öblítsd ki.</p>
+                            <p class="arc">150 ml </p>
+                            <a href="#" class="btn arc-btn w-100">Kosárba</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="hajapolas5" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content dzr-modal">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title">DZR Hajvégápoló Elixír (Makadámia & E-vitamin)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-5">
+                            <img src="img/hajvegapolo.png" class="img-fluid"
+                                alt="DZR Hajvégápoló Elixír (Makadámia & E-vitamin)">
+                        </div>
+                        <div class="col-md-7">
+                            <p><strong>Kinek ajánljuk?</strong></p>
+                            <p>Mindenkinek, aki szeretné megelőzni a hajvégek töredezését, és azonnali
+                                selymességet, illetve fényt adna a frizurájának. Különösen ajánlott
+                                hosszú, száraz végű vagy szálkásodásra hajlamos hajra a mindennapi
+                                ápolás utolsó lépéseként.</p>
+                            <p><strong>Termékleírás:</strong></p>
+                            <p>A DZR Hajvégápoló Elixír könnyed, gyorsan felszívódó olajkomplexuma
+                                makadámiaolajjal és antioxidáns E-vitaminnal zárja le a töredezett
+                                hajvégeket. Azonnal kisimítja a rakoncátlan hajszálakat, megszünteti a
+                                szálkásodást és ragyogó fényt ad a hajnak anélkül, hogy elnehezítené
+                                vagy zsíros hatást keltene.</p>
+                            <p><strong>Használata:</strong></p>
+                            <p>Cseppents 1–2 csepp elixírt a tenyeredbe, dörzsöld össze a kezeidet, majd
+                                simítsd végig a nedves vagy száraz hajvégeken! Ne öblítsd ki.</p>
+                            <p class="arc">50 ml </p>
+                            <a href="#" class="btn arc-btn w-100">Kosárba</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="hajapolas6" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content dzr-modal">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title">DZR Rozmaringos Fejbőrfrissítő és Hajerősítő Tonik</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-5">
+                            <img src="img/rozmaringosfejbor.png" class="img-fluid"
+                                alt="DZR Rozmaringos Fejbőrfrissítő és Hajerősítő Tonik">
+                        </div>
+                        <div class="col-md-7">
+                            <p><strong>Kinek ajánljuk?</strong></p>
+                            <p>Mindenkinek, aki hajhullással, elvékonyodó hajszálakkal vagy fáradt,
+                                egyensúlyát vesztett fejbőrrel küzd, és szeretné serkenteni a haj
+                                természetes növekedését. Különösen ajánlott zsírosodásra hajlamos
+                                vagy viszkető fejbőr frissítésére is.</p>
+                            <p><strong>Termékleírás:</strong></p>
+                            <p>A DZR Rozmaringos Fejbőrfrissítő és Hajerősítő Tonik természetes
+                                rozmaringkivonattal, koffeinnel és niacinnal élénkíti a fejbőr
+                                mikrokeringését, erősíti a hajhagymákat és támogatja az egészséges,
+                                dúsabb hajnövekedést. Kíméletes, alkoholmentes formulája nyugtatja
+                                és frissíti a fejbőrt, miközben nem zsírosítja a hajtöveket.</p>
+                            <p><strong>Használata:</strong></p>
+                            <p>Válaszd el a hajadat több sávban, és cseppents vagy fújj a tonikból
+                                közvetlenül a tiszta (nedves vagy száraz) fejbőrre! Ujjbegyeiddel
+                                finoman masszírozd be 1–2 percig, majd hagyd megszáradni. Nem
+                                szükséges kiöblíteni; napi rendszerességgel alkalmazható.</p>
+                            <p class="arc">100 ml </p>
+                            <a href="#" class="btn arc-btn w-100">Kosárba</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <footer>
+        <script>
+            includeHtml('footer')
+        </script>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>

@@ -2,173 +2,807 @@
 <html lang="hu">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <title>DZR - Sminkoldal</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>DZR - Sminkoldal</title>
 </head>
 
 <body class="smink-oldal-hatter">
-    <div class="kicsi-banner-smink">
-        <h5> INGYENES HÁZHOZSZÁLLíTÁS 15000Ft FELETT * HASZNÁLD A <span class="fw-b">DZR10</span> KUPONKÓDOT 10%
-            KEDVEZMÉNYÉRT!</h5>
+  <div class="kicsi-banner-smink">
+    <h5>INGYENES HÁZHOZSZÁLLÍTÁS 15000Ft FELETT * HASZNÁLD A <span class="fw-b">DZR10</span> KUPONKÓDOT 10%
+      KEDVEZMÉNYÉRT!</h5>
+  </div>
 
-    </div>
+  <script src="js/app.js"></script>
+  <header>
+    <script>
+      includeHtml('header');
+    </script>
+  </header>
 
+  <div id="sminkBanner" class="smink-banner1"></div>
 
-    <script src="js/app.js"></script>
-    <header>
-        <script>
-            includeHtml('header');
-        </script>
-    </header>
+  <div class="container">
+    <main>
+      <div class="row g-4 mt-2">
 
-    <div class="smink-banner1 rounded">
-    </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="smink-kartya">
 
-<div class="container">
-  <main class="position-relative flex-fill">
-    
+            <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal" data-bs-target="#modalRuzs">
+              Megtekintés
+            </button>
 
-    <div class="row g-4 mt-2">
+            <img src="img/dzr_matt_ruzs.png" alt="DZR Velvet Matte Rúzs">
 
-      <div class="col-md-6">
+            <div class="smink-kartya-belso">
+              <small>AJAK</small>
+              <h5>DZR Velvet Matte Rúzs</h5>
+              <p>Bársonyos matt rúzs csipkebogyó-olajjal.</p>
+              <div class="smink-kartya-alja">
+                <span>4 490 Ft</span>
+                <button type="button">Kosárba</button>
+              </div>
+            </div>
 
-        <div class="smink-kartya">
-          <img src="img/dzr_matt_ruzs.png" alt="DZR Velvet Matte Rúzs">
-          <div class="smink-kartya-belso">
-            <small>AJAK</small>
-            <h5>DZR Velvet Matte Rúzs</h5>
-            <p>Bársonyos matt rúzs csipkebogyó-olajjal.</p>
-            <div class="smink-kartya-alja">
-              <span>4 490 Ft</span>
-              <button>Kosárba</button>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="smink-kartya">
+            <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal" data-bs-target="#modalLipOil">
+              Megtekintés
+            </button>
+            <img src="img/dzr_glossy_lipoil.png" alt="DZR Glossy Lip Oil">
+            <div class="smink-kartya-belso">
+              <small>AJAK</small>
+              <h5>DZR Glossy Lip Oil</h5>
+              <p>Fényes ajakolaj ápoló növényi kivonatokkal.</p>
+              <div class="smink-kartya-alja">
+                <span>3 890 Ft</span>
+                <button>Kosárba</button>
+              </div>
             </div>
           </div>
         </div>
 
-        <div class="smink-kartya">
-          <img src="img/dzr_glossy_lipoil.png" alt="DZR Glossy Lip Oil">
-          <div class="smink-kartya-belso">
-            <small>AJAK</small>
-            <h5>DZR Glossy Lip Oil</h5>
-            <p>Fényes ajakolaj ápoló növényi kivonatokkal.</p>
-            <div class="smink-kartya-alja">
-              <span>3 890 Ft</span>
-              <button>Kosárba</button>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="smink-kartya">
+            <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal" data-bs-target="#modalPirosito">
+              Megtekintés
+            </button>
+            <img src="img/dzr_pirosito.png" alt="DZR Soft Rose Pirosító">
+            <div class="smink-kartya-belso">
+              <small>ARC</small>
+              <h5>DZR Soft Rose Pirosító</h5>
+              <p>Finom, építhető árnyalat természetes pírral.</p>
+              <div class="smink-kartya-alja">
+                <span>3 990 Ft</span>
+                <button>Kosárba</button>
+              </div>
             </div>
           </div>
         </div>
 
-        <div class="smink-kartya">
-          <img src="img/dzr_pirosito.png" alt="DZR Soft Rose Pirosító">
-          <div class="smink-kartya-belso">
-            <small>ARC</small>
-            <h5>DZR Soft Rose Pirosító</h5>
-            <p>Finom, építhető árnyalat természetes pírral.</p>
-            <div class="smink-kartya-alja">
-              <span>3 990 Ft</span>
-              <button>Kosárba</button>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="smink-kartya">
+            <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal"
+              data-bs-target="#modalHighlighter">
+              Megtekintés
+            </button>
+            <img src="img/dzr_highlighter.png" alt="DZR Dewy Highlighter">
+            <div class="smink-kartya-belso">
+              <small>ARC</small>
+              <h5>DZR Dewy Highlighter</h5>
+              <p>Selymes fényű kiemelő a friss ragyogásért.</p>
+              <div class="smink-kartya-alja">
+                <span>4 290 Ft</span>
+                <button>Kosárba</button>
+              </div>
             </div>
           </div>
         </div>
 
-        <div class="smink-kartya">
-          <img src="img/dzr_highlighter.png" alt="DZR Dewy Highlighter">
-          <div class="smink-kartya-belso">
-            <small>ARC</small>
-            <h5>DZR Dewy Highlighter</h5>
-            <p>Selymes fényű kiemelő a friss ragyogásért.</p>
-            <div class="smink-kartya-alja">
-              <span>4 290 Ft</span>
-              <button>Kosárba</button>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="smink-kartya">
+            <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal" data-bs-target="#modalAlapozo">
+              Megtekintés
+            </button>
+            <img src="img/dzr_silk_serum_alapozo.png" alt="DZR Silk Serum Alapozó">
+            <div class="smink-kartya-belso">
+              <small>ARC</small>
+              <h5>DZR Silk Serum Alapozó</h5>
+              <p>Könnyed szérumalapozó hialuronsavval.</p>
+              <div class="smink-kartya-alja">
+                <span>6 890 Ft</span>
+                <button>Kosárba</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="smink-kartya">
+            <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal"
+              data-bs-target="#modalKorrektor">
+              Megtekintés
+            </button>
+            <img src="img/dzr_korrektor.png" alt="DZR Brightening Korrektor">
+            <div class="smink-kartya-belso">
+              <small>ARC</small>
+              <h5>DZR Brightening Korrektor</h5>
+              <p>Nem ül rá a ráncokra, kipihent hatást ad.</p>
+              <div class="smink-kartya-alja">
+                <span>3 790 Ft</span>
+                <button>Kosárba</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="smink-kartya">
+            <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal"
+              data-bs-target="#modalSzemhejpaletta">
+              Megtekintés
+            </button>
+            <img src="img/dzr_szemhejpaletta.png" alt="DZR Earthy Szemhéjpaletta">
+            <div class="smink-kartya-belso">
+              <small>SZEM</small>
+              <h5>DZR Earthy Szemhéjpaletta</h5>
+              <p>Meleg, természetes árnyalatok nappalra és estére.</p>
+              <div class="smink-kartya-alja">
+                <span>7 490 Ft</span>
+                <button>Kosárba</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="smink-kartya">
+            <button type="button" class="megtekintes-gomb-smink" data-bs-toggle="modal"
+              data-bs-target="#modalSzempillaSpiral">
+              Megtekintés
+            </button>
+            <img src="img/dzs_szempillaspiral.png" alt="DZR Lift Szempillaspirál">
+            <div class="smink-kartya-belso">
+              <small>SZEM</small>
+              <h5>DZR Lift Szempillaspirál</h5>
+              <p>Ívelő és dúsító spirál csomósodás nélkül.</p>
+              <div class="smink-kartya-alja">
+                <span>3 690 Ft</span>
+                <button>Kosárba</button>
+              </div>
             </div>
           </div>
         </div>
 
       </div>
 
-      <div class="col-md-6">
+      <div class="modal fade" id="modalRuzs" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content smink-modal">
 
-        <div class="smink-kartya">
-          <img src="img/dzr_silk_serum_alapozo.png" alt="DZR Silk Serum Alapozó">
-          <div class="smink-kartya-belso">
-            <small>ARC</small>
-            <h5>DZR Silk Serum Alapozó</h5>
-            <p>Könnyed szérumalapozó hialuronsavval.</p>
-            <div class="smink-kartya-alja">
-              <span>6 890 Ft</span>
-              <button>Kosárba</button>
+            <div class="modal-header border-0">
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
             </div>
+
+            <div class="modal-body">
+              <div class="row align-items-center g-4">
+
+                <div class="col-md-6">
+                  <img src="img/dzr_matt_ruzs.png" alt="DZR Velvet Matte Rúzs" class="img-fluid rounded-3">
+                </div>
+
+                <div class="col-md-6">
+                  <small class="text-uppercase fw-bold">AJAK</small>
+                  <h3 class="mt-1">DZR Velvet Matte Rúzs</h3>
+                  <p class="fw-bold fs-5">4 490 Ft</p>
+
+                  <p class="mb-3">
+                    Bársonyos, puha matt rúzs, amely gazdag pigmentáltságot ad anélkül,
+                    hogy húzná vagy kiszárítaná az ajkakat. Könnyű textúrája miatt kényelmes
+                    marad napközben és alkalmi sminkhez is.
+                  </p>
+
+                  <p class="mb-3">
+                    <strong>Főbb összetevők:</strong> csipkebogyó-olaj az ajkak táplálásához
+                    és puhításához, E-vitamin a komfortérzetért.
+                  </p>
+
+                  <p class="mb-3">
+                    <strong>Használat:</strong> Vidd fel közvetlenül az ajkakra, vagy a finomabb,
+                    elmosott hatásért ütögesd be ujjbeggyel.
+                  </p>
+
+                  <p class="mb-3">
+                    <small>Kiszerelés: 4 g • Állatkísérlet-mentes • Mindennapi viseletre</small>
+                  </p>
+
+                  <button type="button" class="btn smink-modal-gomb">Kosárba</button>
+                </div>
+
+                <div class="mb-3">
+                  <strong class="d-block mb-1">Elérhető árnyalatok:</strong>
+                  <div class="d-flex flex-wrap gap-3">
+                    <span class="d-flex align-items-center gap-1">
+                      <span class="arnyalatok" style="background-color: #D3968C;"></span>
+                      <small>01 Nude Rose</small>
+                    </span>
+                    <span class="d-flex align-items-center gap-1">
+                      <span class="arnyalatok" style="background-color: #9E4758;"></span>
+                      <small>02 Soft Berry</small>
+                    </span>
+                    <span class="d-flex align-items-center gap-1">
+                      <span class="arnyalatok" style="background-color: #B85D43;"></span>
+                      <small>03 Warm Terracotta</small>
+                    </span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
           </div>
         </div>
-
-        <div class="smink-kartya">
-          <img src="img/dzr_korrektor.png" alt="DZR Brightening Korrektor">
-          <div class="smink-kartya-belso">
-            <small>ARC</small>
-            <h5>DZR Brightening Korrektor</h5>
-            <p>Nem ül rá a ráncokra, kipihent hatást ad.</p>
-            <div class="smink-kartya-alja">
-              <span>3 790 Ft</span>
-              <button>Kosárba</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="smink-kartya">
-          <img src="img/dzr_szemhejpaletta.png" alt="DZR Earthy Szemhéjpaletta">
-          <div class="smink-kartya-belso">
-            <small>SZEM</small>
-            <h5>DZR Earthy Szemhéjpaletta</h5>
-            <p>Meleg, természetes árnyalatok nappalra és estére.</p>
-            <div class="smink-kartya-alja">
-              <span>7 490 Ft</span>
-              <button>Kosárba</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="smink-kartya">
-          <img src="img/dzs_szempillaspiral.png" alt="DZR Lift Szempillaspirál">
-          <div class="smink-kartya-belso">
-            <small>SZEM</small>
-            <h5>DZR Lift Szempillaspirál</h5>
-            <p>Ívelő és dúsító spirál csomósodás nélkül.</p>
-            <div class="smink-kartya-alja">
-              <span>3 690 Ft</span>
-              <button>Kosárba</button>
-            </div>
-          </div>
-        </div>
-
       </div>
-    </div>
 
-  </main>
-</div>
+      <div class="modal fade" id="modalLipOil" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content smink-modal">
 
+            <div class="modal-header border-0">
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
 
+            <div class="modal-body">
+              <div class="row align-items-center g-4">
 
+                <div class="col-md-6">
+                  <img src="img/dzr_glossy_lipoil.png" alt="DZR Glossy Lip Oil" class="img-fluid rounded-3">
+                </div>
 
+                <div class="col-md-6">
+                  <small class="text-uppercase fw-bold">AJAK</small>
+                  <h3 class="mt-1">DZR Glossy Lip Oil</h3>
+                  <p class="fw-bold fs-5">3 890 Ft</p>
 
+                  <p>
+                    Könnyed, üveges fényű ajakolaj, amely ragacsos érzet nélkül teszi
+                    teltebbé és puhává az ajkakat. Természetes, üde csillogást ad,
+                    miközben intenzíven ápolja a kiszáradásra hajlamos bőrt.
+                  </p>
 
+                  <p class="mb-2">
+                    <strong>Főbb összetevők:</strong> jojoba- és csipkebogyó-olaj a mély
+                    hidratálásért, növényi kivonatok a selymes komfortérzetért.
+                  </p>
 
+                  <p class="mb-2">
+                    <strong>Használat:</strong> Vidd fel önmagában a természetes fényért,
+                    vagy rétegezd a DZR Velvet Matte Rúzs fölé a telt hatásért.
+                  </p>
 
+                  <p class="mb-3">
+                    <small>Kiszerelés: 6 ml • Állatkísérlet-mentes • Nem ragad</small>
+                  </p>
 
-    <footer>
-        <script>
-            includeHtml('footer')
-        </script>
-    </footer>
+                  <button type="button" class="btn smink-modal-gomb">Kosárba</button>
+                </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+              </div>
 
+              <div class="mb-3">
+                <strong class="d-block mb-1">Elérhető árnyalatok:</strong>
+                <div class="d-flex flex-wrap gap-3">
+                  <span class="d-flex align-items-center gap-1">
+                    <span class="arnyalatok" style="background-color: #E8B4A2;"></span>
+                    <small>01 Sheer Petal</small>
+                  </span>
+                  <span class="d-flex align-items-center gap-1">
+                    <span class="arnyalatok" style="background-color: #C97A63;"></span>
+                    <small>02 Honey Dew</small>
+                  </span>
+                  <span class="d-flex align-items-center gap-1">
+                    <span class="arnyalatok" style="background-color: #9E4758;"></span>
+                    <small>03 Berry Glaze</small>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <div class="modal fade" id="modalPirosito" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content smink-modal">
+
+            <div class="modal-header border-0">
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+              <div class="row align-items-center g-4">
+
+                <div class="col-md-6">
+                  <img src="img/dzr_pirosito.png" alt="DZR Soft Rose Pirosító" class="img-fluid rounded-3">
+                </div>
+
+                <div class="col-md-6">
+                  <small class="text-uppercase fw-bold">ARC</small>
+                  <h3 class="mt-1">DZR Soft Rose Pirosító</h3>
+                  <p class="fw-bold fs-5">3 990 Ft</p>
+
+                  <p>
+                    Finom, bársonyosan eldolgozható pirosító, amellyel friss, természetes
+                    pírt varázsolhatsz az orcákra. Könnyed textúrája nem foltosodik, és
+                    szépen építhető a finom nappali hatástól a karakteresebb sminkig.
+                  </p>
+
+                  <p class="mb-2">
+                    <strong>Főbb összetevők:</strong> csipkebogyó-olaj a bőr puhaságáért,
+                    finomra őrölt ásványi pigmentek az egyenletes színleadásért.
+                  </p>
+
+                  <p class="mb-2">
+                    <strong>Használat:</strong> Vidd fel az arccsont legmagasabb pontjára
+                    puha ecsettel vagy ujjbeggyel, majd satírozd el a halánték felé.
+                  </p>
+
+                  <div class="mb-3 pirosito-arnyalatok">
+                    <strong class="d-block mb-2">Elérhető árnyalatok:</strong>
+                    <div class="d-flex flex-wrap gap-3">
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #D3968C;"></span>
+                        <span>01 Soft Rose</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #E0A99B;"></span>
+                        <span>02 Peach Blossom</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #A85763;"></span>
+                        <span>03 Dusty Mauve</span>
+                      </span>
+
+                    </div>
+                  </div>
+
+                  <p class="mb-3">
+                    <small>Kiszerelés: 5 g • Állatkísérlet-mentes • Könnyen satírozható</small>
+                  </p>
+
+                  <button type="button" class="btn smink-modal-gomb">Kosárba</button>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. termék modálja: DZR Dewy Highlighter -->
+      <div class="modal fade" id="modalHighlighter" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content smink-modal">
+
+            <div class="modal-header border-0">
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+              <div class="row align-items-center g-4">
+
+                <div class="col-md-6">
+                  <img src="img/dzr_highlighter.png" alt="DZR Dewy Highlighter" class="img-fluid rounded-3">
+                </div>
+
+                <div class="col-md-6">
+                  <small class="text-uppercase fw-bold">ARC</small>
+                  <h3 class="mt-1">DZR Dewy Highlighter</h3>
+                  <p class="fw-bold fs-5">4 290 Ft</p>
+
+                  <p>
+                    Selymes fényű kiemelő, amely túlzott csillámok nélkül ad friss,
+                    egészséges ragyogást. Könnyed textúrája szépen beleolvad a bőrbe,
+                    így üde, természetes fényt kölcsönöz nappal és este is.
+                  </p>
+
+                  <p class="mb-2">
+                    <strong>Főbb összetevők:</strong> szkvalán a bőr rugalmasságáért,
+                    növényi kivonatok a komfortos, ápolt érzetért.
+                  </p>
+
+                  <p class="mb-2">
+                    <strong>Használat:</strong> Finoman ütögesd az arccsont legmagasabb
+                    pontjára, az orrnyeregre és a szemöldökcsont alá.
+                  </p>
+
+                  <div class="mb-3 highlighter-arnyalatok">
+                    <strong class="d-block mb-2">Elérhető árnyalatok:</strong>
+                    <div class="d-flex flex-wrap gap-3">
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #F3D5B5;"></span>
+                        <span>01 Champagne Glow</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #E6B8A2;"></span>
+                        <span>02 Golden Peach</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #D49A8A;"></span>
+                        <span>03 Rose Pearl</span>
+                      </span>
+
+                    </div>
+                  </div>
+
+                  <p class="mb-3">
+                    <small>Kiszerelés: 6 g • Állatkísérlet-mentes • Természetes fény</small>
+                  </p>
+
+                  <button type="button" class="btn smink-modal-gomb">Kosárba</button>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="modalAlapozo" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content smink-modal">
+
+            <div class="modal-header border-0">
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+              <div class="row align-items-center g-4">
+
+                <div class="col-md-6">
+                  <img src="img/dzr_silk_serum_alapozo.png" alt="DZR Silk Serum Alapozó" class="img-fluid rounded-3">
+                </div>
+
+                <div class="col-md-6">
+                  <small class="text-uppercase fw-bold">ARC</small>
+                  <h3 class="mt-1">DZR Silk Serum Alapozó</h3>
+                  <p class="fw-bold fs-5">6 890 Ft</p>
+
+                  <p>
+                    Könnyed szérumalapozó, amely egységesíti a bőrtónust anélkül, hogy
+                    nehéz vagy maszkhatású lenne. Rugalmas formulája egész nap kényelmes
+                    viseletet nyújt, és meghagyja a bőr természetes textúráját.
+                  </p>
+
+                  <p class="mb-2">
+                    <strong>Főbb összetevők:</strong> hialuronsav a hidratáltságért,
+                    niacinamid a kiegyensúlyozott, ápolt bőrkért.
+                  </p>
+
+                  <p class="mb-2">
+                    <strong>Használat:</strong> Használat előtt rázd fel, majd oszlasd el
+                    az arcon kézzel, szivaccsal vagy alapozóecsettel.
+                  </p>
+
+                  <div class="mb-3 alapozok-arnyalatok">
+                    <strong class="d-block mb-2">Elérhető árnyalatok:</strong>
+                    <div class="d-flex flex-wrap gap-3">
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #F1D3BA;"></span>
+                        <span>01 Light Ivory</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #E2B896;"></span>
+                        <span>02 Natural Beige</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #C99672;"></span>
+                        <span>03 Warm Sand</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #C99672;"></span>
+                        <span>04 Warm Sand</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #9C6B4B;"></span>
+                        <span>05 Golden Caramel</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #6B442E;"></span>
+                        <span>06 Rich Bronze</span>
+                      </span>
+
+                    </div>
+                  </div>
+
+                  <p class="mb-3">
+                    <small>Kiszerelés: 30 ml • Állatkísérlet-mentes • Hialuronsavval</small>
+                  </p>
+
+                  <button type="button" class="btn smink-modal-gomb">Kosárba</button>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="modalKorrektor" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content smink-modal">
+
+            <div class="modal-header border-0">
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+              <div class="row align-items-center g-4">
+
+                <div class="col-md-6">
+                  <img src="img/dzr_korrektor.png" alt="DZR Brightening Korrektor" class="img-fluid rounded-3">
+                </div>
+
+                <div class="col-md-6">
+                  <small class="text-uppercase fw-bold">ARC</small>
+                  <h3 class="mt-1">DZR Brightening Korrektor</h3>
+                  <p class="fw-bold fs-5">3 790 Ft</p>
+
+                  <p>
+                    Üdítő, könnyed korrektor, amely segít optikailag frissebbé tenni
+                    a szem alatti területet és elrejteni a kisebb bőrhibákat. Krémes
+                    állaga nem ül meg a finom vonalakban, és kényelmesen eldolgozható.
+                  </p>
+
+                  <p class="mb-2">
+                    <strong>Főbb összetevők:</strong> panthenol a bőr nyugtatásáért,
+                    hidratáló növényi összetevők a rugalmas végeredményért.
+                  </p>
+
+                  <p class="mb-2">
+                    <strong>Használat:</strong> Vigyél fel vékony réteget a szem alá vagy
+                    a célzott pontokra, majd finoman ütögesd el.
+                  </p>
+
+                  <div class="mb-3 korrektor-arnyalatok">
+                    <strong class="d-block mb-2">Elérhető árnyalatok:</strong>
+                    <div class="d-flex flex-wrap gap-3">
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #F4D9C4;"></span>
+                        <span>01 Fair Silk</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #E5BC9E;"></span>
+                        <span>02 Soft Peach</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #CE9D7B;"></span>
+                        <span>03 Medium Warm</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #CE9D7B;"></span>
+                        <span>04 Medium Warm</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #A47252;"></span>
+                        <span>05 Warm Amber</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #734A32;"></span>
+                        <span>06 Deep Chestnut</span>
+                      </span>
+
+                    </div>
+                  </div>
+
+                  <p class="mb-3">
+                    <small>Kiszerelés: 5 ml • Állatkísérlet-mentes • Nem ül be a vonalakba</small>
+                  </p>
+
+                  <button type="button" class="btn smink-modal-gomb">Kosárba</button>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="modalSzemhejpaletta" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content smink-modal">
+
+            <div class="modal-header border-0">
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+              <div class="row align-items-center g-4">
+
+                <div class="col-md-6">
+                  <img src="img/dzr_szemhejpaletta.png" alt="DZR Earthy Szemhéjpaletta" class="img-fluid rounded-3">
+                </div>
+
+                <div class="col-md-6">
+                  <small class="text-uppercase fw-bold">SZEM</small>
+                  <h3 class="mt-1">DZR Earthy Szemhéjpaletta</h3>
+                  <p class="fw-bold fs-5">7 490 Ft</p>
+
+                  <p>
+                    Meleg, földszínű tónusokból összeállított szemhéjpaletta, amellyel
+                    könnyedén készíthetsz visszafogott nappali sminket és mélyebb,
+                    hangsúlyosabb megjelenést is. Jól satírozható, építhető árnyalatok.
+                  </p>
+
+                  <p class="mb-2">
+                    <strong>Főbb összetevők:</strong> finom textúrájú ásványi pigmentek,
+                    selymes kötőanyagok a könnyű eldolgozhatóságért.
+                  </p>
+
+                  <p class="mb-2">
+                    <strong>Használat:</strong> A világosabb árnyalatot vidd fel alapnak
+                    a szemhéjra, a mélyebb tónusokkal pedig árnyékolj a külső zugban.
+                  </p>
+
+                  <div class="mb-3 paletta-arnyalatok">
+                    <strong class="d-block mb-2">Elérhető árnyalatok:</strong>
+                    <div class="d-flex flex-wrap gap-3">
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #E8D5C4;"></span>
+                        <span>01 Warm Oat</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #B6896B;"></span>
+                        <span>02 Cinnamon Bark</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #5C3D2E;"></span>
+                        <span>03 Deep Espresso</span>
+                      </span>
+
+                    </div>
+                  </div>
+
+                  <p class="mb-3">
+                    <small>Kiszerelés: 9 g • Állatkísérlet-mentes • Jól satírozható</small>
+                  </p>
+
+                  <button type="button" class="btn smink-modal-gomb">Kosárba</button>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="modalSzempillaSpiral" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content smink-modal">
+
+            <div class="modal-header border-0">
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+              <div class="row align-items-center g-4">
+
+                <div class="col-md-6">
+                  <img src="img/dzs_szempillaspiral.png" alt="DZR Lift Szempillaspirál" class="img-fluid rounded-3">
+                </div>
+
+                <div class="col-md-6">
+                  <small class="text-uppercase fw-bold">SZEM</small>
+                  <h3 class="mt-1">DZR Lift Szempillaspirál</h3>
+                  <p class="fw-bold fs-5">3 690 Ft</p>
+
+                  <p>
+                    Ívelő és dúsító szempillaspirál, amely megemeli a pillákat, szépen
+                    szétválasztja őket, és csomósodás nélkül rétegezhető. Nyitottabb,
+                    éberebb tekintetet ad a mindennapokban.
+                  </p>
+
+                  <p class="mb-2">
+                    <strong>Főbb összetevők:</strong> ápoló viaszok a rugalmas tartásért,
+                    kondicionáló összetevők a puha pillákért.
+                  </p>
+
+                  <p class="mb-2">
+                    <strong>Használat:</strong> Húzd végig a kefét a pillák tövétől a
+                    hegyükig enyhe cikk-cakk mozdulatokkal.
+                  </p>
+
+                  <div class="mb-3 spiral-arnyalatok">
+                    <strong class="d-block mb-2">Elérhető árnyalatok:</strong>
+                    <div class="d-flex flex-wrap gap-3">
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #1A1A1A;"></span>
+                        <span>01 Pitch Black</span>
+                      </span>
+
+                      <span class="d-inline-flex align-items-center gap-2">
+                        <span class="arnyalatok" style="background-color: #4A3228;"></span>
+                        <span>02 Soft Brown</span>
+                      </span>
+
+                    </div>
+                  </div>
+
+                  <p class="mb-3">
+                    <small>Kiszerelés: 10 ml • Állatkísérlet-mentes • Csomósodásmentes</small>
+                  </p>
+
+                  <button type="button" class="btn smink-modal-gomb">Kosárba</button>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <script>
+      includeHtml('footer');
+    </script>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    let banner = document.getElementById("sminkBanner");
+    let honap = new Date().getMonth() + 1;
+
+    if (honap >= 3 && honap <= 5) {
+      banner.style.backgroundImage = "url('img/tavaszi_banner_smink.png')";
+    } else if (honap >= 6 && honap <= 8) {
+      banner.style.backgroundImage = "url('img/nyari_banner_smink.png')";
+    } else if (honap >= 9 && honap <= 11) {
+      banner.style.backgroundImage = "url('img/oszi_banner_smink.png')";
+    } else {
+      banner.style.backgroundImage = "url('img/teli_banner_smink.png')";
+    }
+  </script>
 </body>
 
 </html>
