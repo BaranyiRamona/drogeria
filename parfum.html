@@ -25,6 +25,13 @@
 
     <div class="container">
         <main>
+            <div class="parfum-tipp-doboz">
+                <button type="button" class="parfum-gomb" onclick="alkalomTipp('nap')">Napközbenre</button>
+                <button type="button" class="parfum-gomb" onclick="alkalomTipp('este')">Estére</button>
+                <button type="button" class="parfum-gomb" onclick="alkalomTipp('hideg')">Hűvös napokra</button>
+                <p id="parfum-ajanlas" class="parfum-szoveg">Válassz egy alkalmat illat-ötletért!</p>
+            </div>
+
             <div class="row g-4 mt-2">
                 <h1 class="text-center">Női parfümök és testpermetek</h1>
                 <hr>
@@ -196,7 +203,7 @@
                             </div>
                             <div class="d-flex justify-content-between align-items-center mt-4">
                                 <span class="fs-5 fw-bold">24 990 Ft</span>
-                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                                <a href="parfum.html" class="btn smink-modal-gomb" data-bs-dismiss="modal">Kosárba</a>
                             </div>
                         </div>
                     </div>
@@ -221,7 +228,7 @@
                             </div>
                             <div class="d-flex justify-content-between align-items-center mt-4">
                                 <span class="fs-5 fw-bold">21 990 Ft</span>
-                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                                <a href="parfum.html" class="btn smink-modal-gomb" data-bs-dismiss="modal">Kosárba</a>
                             </div>
                         </div>
                     </div>
@@ -246,7 +253,8 @@
                             </div>
                             <div class="d-flex justify-content-between align-items-center mt-4">
                                 <span class="fs-5 fw-bold">16 490 Ft</span>
-                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                                <a href="parfum.html" class="btn smink-modal-gomb" data-bs-dismiss="modal">Kosárba</a>
+
                             </div>
                         </div>
                     </div>
@@ -271,7 +279,8 @@
                             </div>
                             <div class="d-flex justify-content-between align-items-center mt-4">
                                 <span class="fs-5 fw-bold">15 990 Ft</span>
-                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                                <a href="parfum.html" class="btn smink-modal-gomb" data-bs-dismiss="modal">Kosárba</a>
+
                             </div>
                         </div>
                     </div>
@@ -296,7 +305,8 @@
                             </div>
                             <div class="d-flex justify-content-between align-items-center mt-4">
                                 <span class="fs-5 fw-bold">18 290 Ft</span>
-                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                                <a href="parfum.html" class="btn smink-modal-gomb" data-bs-dismiss="modal">Kosárba</a>
+
                             </div>
                         </div>
                     </div>
@@ -321,7 +331,8 @@
                             </div>
                             <div class="d-flex justify-content-between align-items-center mt-4">
                                 <span class="fs-5 fw-bold">19 890 Ft</span>
-                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                                <a href="parfum.html" class="btn smink-modal-gomb" data-bs-dismiss="modal">Kosárba</a>
+
                             </div>
                         </div>
                     </div>
@@ -340,13 +351,16 @@
                             <p class="text-uppercase text-muted small fw-bold">Fás • Ámbrás • Fűszeres</p>
                             <p>Sötét nemesfa, meleg borostyán, fekete bors és friss gyógynövények rétegzett illata.</p>
                             <div class="illatjegyek my-3 p-3 bg-light rounded">
-                                <p class="mb-1"><strong>Fejjegy:</strong> Fekete bors, bergamotthéj, friss mentalevél</p>
+                                <p class="mb-1"><strong>Fejjegy:</strong> Fekete bors, bergamotthéj, friss mentalevél
+                                </p>
                                 <p class="mb-1"><strong>Szívjegy:</strong> Cédrusfa, füstös tölgy, balzsamos gyanta</p>
-                                <p class="mb-0"><strong>Alapjegy:</strong> Aranyló ámbra, madagaszkári vanília, vetiver</p>
+                                <p class="mb-0"><strong>Alapjegy:</strong> Aranyló ámbra, madagaszkári vanília, vetiver
+                                </p>
                             </div>
                             <div class="d-flex justify-content-between align-items-center mt-4">
                                 <span class="fs-5 fw-bold">26 490 Ft</span>
-                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                                <a href="parfum.html" class="btn smink-modal-gomb" data-bs-dismiss="modal">Kosárba</a>
+
                             </div>
                         </div>
                     </div>
@@ -371,12 +385,15 @@
                             </div>
                             <div class="d-flex justify-content-between align-items-center mt-4">
                                 <span class="fs-5 fw-bold">24 990 Ft</span>
-                                <button type="button" class="btn btn-dark px-4 py-2">Kosárba</button>
+                                <a href="parfum.html" class="btn smink-modal-gomb" data-bs-dismiss="modal">Kosárba</a>
+
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+
+            
 
         </main>
     </div>
@@ -389,6 +406,20 @@
 
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  
+    <script>
+        function alkalomTipp(alkalom) {
+    let szoveg = document.getElementById("parfum-ajanlas");
+
+    if (alkalom == "nap") {
+      szoveg.innerHTML = "Napközbenre a könnyed, lágyabb, friss vagy finom virágos-édes illatok a legkényelmesebbek.";
+    } else if (alkalom == "este") {
+      szoveg.innerHTML = "Estére jól működnek a mélyebb, melegebb, karakteresebb illatjegyek.";
+    } else {
+      szoveg.innerHTML = "Hűvös időben szuperül érvényesülnek a fűszeres, fás, karamellás vagy vaníliás illatok.";
+    }
+  }
+    </script>
 </body>
 
 </html>

@@ -283,6 +283,38 @@ body {
   background: #105666;
 }
 
+.sminktipp-doboz {
+  background-color: #F7F4D5;
+  border: 1px solid #D3968C;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.sminktipp-gomb {
+  background-color: #0A3323;
+  color: #F7F4D5;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sminktipp-gomb:hover {
+  background-color: #839958;
+  color: #0A3323;
+}
+
+.sminktipp-szoveg {
+  margin-top: 10px;
+  margin-bottom: 0;
+  font-size: 15px;
+  color: #0A3323;
+}
+
 /* smink arnyalatok */
 
 .arnyalatok{
@@ -292,6 +324,8 @@ body {
   border-radius: 50%;
   border: 1px solid #0A3323;
 }
+
+
 
 
 .megtekintes-gomb-smink {
@@ -311,6 +345,12 @@ body {
 .megtekintes-gomb-smink:hover {
   background-color: #D3968C;
   color: #FAF8EA;
+}
+
+.kosar-szamlalo {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0A3323;
 }
 
 /* Parfüm oldal */
@@ -395,6 +435,40 @@ body {
 
 .parfum-kartya-alja button:hover {
     background: #105666;
+}
+
+.parfum-tipp-doboz {
+  background-color: #F7F4D5;
+  border: 1px solid #D3968C;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.parfum-gomb {
+  background-color: #0A3323;
+  color: #F7F4D5;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-right: 6px;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.parfum-gomb:hover {
+  background-color: #839958;
+  color: #0A3323;
+}
+
+.parfum-szoveg {
+  margin-top: 8px;
+  margin-bottom: 0;
+  font-size: 15px;
+  color: #0A3323;
 }
 
 
